@@ -17,7 +17,7 @@
             s = document.getElementById('preloader');
             e ? s && s.parentNode && s.parentNode.removeChild(s) :
             (setTimeout(function() {
-                    s.classList.add('preloaded');
+                    s && s.classList.add('preloaded');
                 }, 1000),
                 setTimeout(function() {
                     s && s.parentNode && s.parentNode.removeChild(s);
@@ -238,7 +238,7 @@
                 }).on(
                     'circle-animation-progress',
                     function(event, progress, stepValue) {
-                        $(this).parent().find('.label').html((stepValue * 100).toFixed(0) + '%');
+                        $(this).parent().find('.label').text((stepValue * 100).toFixed(0) + '%');
                     }
                 ).stop();
             }
@@ -263,7 +263,7 @@
                 }).on(
                     'circle-animation-progress',
                     function(event, progress, stepValue) {
-                        $(this).parent().find('.label').html((stepValue * 100).toFixed(0) + '%');
+                        $(this).parent().find('.label').text((stepValue * 100).toFixed(0) + '%');
                     }
                 ).stop();
             }
