@@ -212,8 +212,61 @@
     color: #ffffff;
 }
 
+/* Logo sizing & mobile responsiveness safeguards */
+html,
+body {
+    overflow-x: clip;
+    max-width: 100%;
+}
+
+.mobile-menu-bar .name img {
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.soheilabbasnia__nav__wrapper .logo img {
+    width: 36px;
+    height: 36px;
+    border-radius: 9px;
+    object-fit: cover;
+}
+
+.preloader .logo img,
+#preloader .logo img {
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
 @media (max-width: 767px) {
     .portfolio-item {
         padding: 1.25rem;
+    }
+
+    .portfolio-filters {
+        gap: 0.4rem;
+    }
+
+    .portfolio-filter-btn {
+        padding: 0.38rem 0.8rem;
+        font-size: 0.76rem;
+    }
+
+    .plan-card,
+    .ai-plan-card {
+        padding: 1.25rem;
+    }
+
+    .plan-card-top {
+        flex-wrap: wrap;
+    }
+
+    .consult-dialog {
+        padding: 1.25rem;
+        max-height: 90vh;
     }
 }
