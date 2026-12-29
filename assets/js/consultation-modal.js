@@ -88,6 +88,7 @@
 
         var form = document.getElementById("consultForm");
         var planInput = document.getElementById("consultPlan");
+        var customPlanCtrl = planInput && planInput.tagName === "SELECT" ? enhanceSelect(planInput) : null;
         var serviceSelect = document.getElementById("consultService");
         var customSelectCtrl = enhanceSelect(serviceSelect);
         var statusBox = document.getElementById("consultStatus");
@@ -219,7 +220,10 @@
 
         function openModal(planName, serviceVal) {
             clearStatus();
-            if (planInput) planInput.value = planName || "";
+            if (planInput) {
+                planInput.value = planName || "";
+                if (customPlanCtrl) customPlanCtrl.sync();
+            }
             if (serviceSelect && serviceVal) {
                 serviceSelect.value = serviceVal;
                 if (customSelectCtrl) customSelectCtrl.sync();
@@ -235,6 +239,7 @@
 
         function closeModal() {
             if (customSelectCtrl) customSelectCtrl.close();
+            if (customPlanCtrl) customPlanCtrl.close();
             modal.classList.remove("is-open");
             modal.setAttribute("aria-hidden", "true");
             document.body.style.overflow = "";
@@ -327,6 +332,7 @@
                         );
                         form.reset();
                         if (customSelectCtrl) customSelectCtrl.sync();
+                        if (customPlanCtrl) customPlanCtrl.sync();
                     } else {
                         showStatus(
                             isFa
