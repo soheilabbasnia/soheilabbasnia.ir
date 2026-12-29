@@ -323,9 +323,26 @@ html:not(.dark) body {
     height: 36px;
 }
 
-/* Align desktop sidebar hover tooltips vertically & clear of the circle button */
+/* Center icons cleanly inside circular hover/active halo & fix tooltip side */
 .soheilabbasnia__nav__wrapper ul li > a {
     position: relative;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    line-height: 1 !important;
+    padding: 0 !important;
+}
+
+.soheilabbasnia__nav__wrapper ul li > a > span {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    line-height: 1 !important;
+}
+
+.soheilabbasnia__nav__wrapper ul li > a > span > i {
+    display: block;
+    line-height: 1 !important;
 }
 
 .soheilabbasnia__nav__wrapper ul li > a::before,
@@ -335,16 +352,25 @@ html:not(.dark) body {
     pointer-events: none;
 }
 
-.soheilabbasnia__nav__wrapper ul li > a::before {
-    inset-inline-end: 3.1rem !important;
+html[dir="rtl"] .soheilabbasnia__nav__wrapper ul li > a::before {
+    right: 3.1rem !important;
     left: auto !important;
+    white-space: nowrap;
+}
+
+html[dir="rtl"] .soheilabbasnia__nav__wrapper ul li > a::after {
+    right: 2.65rem !important;
+    left: auto !important;
+}
+
+html[dir="ltr"] .soheilabbasnia__nav__wrapper ul li > a::before {
+    left: 3.1rem !important;
     right: auto !important;
     white-space: nowrap;
 }
 
-.soheilabbasnia__nav__wrapper ul li > a::after {
-    inset-inline-end: 2.65rem !important;
-    left: auto !important;
+html[dir="ltr"] .soheilabbasnia__nav__wrapper ul li > a::after {
+    left: 2.65rem !important;
     right: auto !important;
 }
 
