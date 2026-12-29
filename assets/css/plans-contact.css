@@ -80,10 +80,21 @@
     }
 }
 
-@media (max-width: 639px) {
+@media (max-width: 767px) {
+    .pricing-grid {
+        flex-direction: column;
+        overflow-x: visible;
+        scroll-snap-type: none;
+    }
+
     .pricing-grid > .plan-card {
-        flex: 0 0 84%;
-        min-width: 250px;
+        flex: 1 1 auto;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .pricing-nav {
+        display: none;
     }
 }
 

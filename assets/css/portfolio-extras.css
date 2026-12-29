@@ -374,6 +374,14 @@ html[dir="ltr"] .soheilabbasnia__nav__wrapper ul li > a::after {
     right: auto !important;
 }
 
+/* Prevent fixed mobile header from covering section tops when jumping from menu */
+@media (max-width: 1279px) {
+    [data-scroll-index],
+    #ai-pricing {
+        scroll-margin-top: 84px;
+    }
+}
+
 @media (max-width: 767px) {
     .portfolio-item {
         padding: 1.25rem;
