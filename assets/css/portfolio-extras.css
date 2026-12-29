@@ -302,6 +302,31 @@ html:not(.dark) body {
     background-color: rgba(0, 188, 145, 0.35) !important;
 }
 
+/* Align desktop sidebar hover tooltips vertically & clear of the circle button */
+.soheilabbasnia__nav__wrapper ul li > a {
+    position: relative;
+}
+
+.soheilabbasnia__nav__wrapper ul li > a::before,
+.soheilabbasnia__nav__wrapper ul li > a::after {
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    pointer-events: none;
+}
+
+.soheilabbasnia__nav__wrapper ul li > a::before {
+    inset-inline-end: 3.1rem !important;
+    left: auto !important;
+    right: auto !important;
+    white-space: nowrap;
+}
+
+.soheilabbasnia__nav__wrapper ul li > a::after {
+    inset-inline-end: 2.65rem !important;
+    left: auto !important;
+    right: auto !important;
+}
+
 @media (max-width: 767px) {
     .portfolio-item {
         padding: 1.25rem;
