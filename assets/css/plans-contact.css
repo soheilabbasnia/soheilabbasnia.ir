@@ -1,0 +1,612 @@
+/* Pricing plans, AI custom card & consultation modal — matched strictly to site monochrome + #00bc91 theme */
+.pricing-header-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.75rem;
+}
+
+.pricing-free-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.5rem 1.1rem;
+    font-size: 0.78rem;
+    font-weight: 500;
+    line-height: 1;
+    border-radius: 2.5rem;
+    background-color: rgba(0, 188, 145, 0.08);
+    color: #069c7a;
+    border: 1px solid rgba(0, 188, 145, 0.45);
+    cursor: pointer;
+    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+.dark .pricing-free-badge {
+    background-color: rgba(0, 188, 145, 0.08);
+    color: #00bc91;
+    border-color: rgba(0, 188, 145, 0.45);
+}
+
+.pricing-free-badge:hover {
+    background-color: #00bc91;
+    border-color: #00bc91;
+    color: #ffffff;
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+
+@media (max-width: 1023px) {
+    .pricing-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.plan-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding: 1.65rem 1.5rem;
+    border-radius: 1rem;
+    border: 1px solid #e8e8e8;
+    background-color: transparent;
+    transition: border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.dark .plan-card {
+    border-color: #2d2e2f;
+    background-color: rgba(255, 255, 255, 0.012);
+}
+
+.plan-card:hover {
+    border-color: #00bc91;
+}
+
+.plan-card--featured {
+    border-color: rgba(0, 188, 145, 0.55);
+    background-color: rgba(0, 188, 145, 0.03);
+}
+
+.dark .plan-card--featured {
+    border-color: rgba(0, 188, 145, 0.5);
+    background-color: rgba(0, 188, 145, 0.035);
+}
+
+.plan-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.65rem;
+    margin-bottom: 0.45rem;
+}
+
+.plan-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #18191a;
+    line-height: 1.3;
+    margin: 0;
+}
+
+.dark .plan-title {
+    color: #ffffff;
+}
+
+.plan-subtitle {
+    font-size: 0.8125rem;
+    color: #707070;
+    margin: 0 0 1.25rem;
+    line-height: 1.6;
+}
+
+.dark .plan-subtitle {
+    color: #999999;
+}
+
+.plan-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.2rem 0.65rem;
+    font-size: 0.7rem;
+    font-weight: 500;
+    line-height: 1.3;
+    border-radius: 2.5rem;
+    background-color: rgba(0, 188, 145, 0.12);
+    color: #069c7a;
+    border: 1px solid rgba(0, 188, 145, 0.35);
+    white-space: nowrap;
+}
+
+.dark .plan-badge {
+    background-color: rgba(0, 188, 145, 0.12);
+    color: #00bc91;
+    border-color: rgba(0, 188, 145, 0.35);
+}
+
+.plan-toggle {
+    display: inline-flex;
+    padding: 0.15rem;
+    border-radius: 2.5rem;
+    border: 1px solid #e8e8e8;
+    background-color: transparent;
+    gap: 0.15rem;
+}
+
+.dark .plan-toggle {
+    border-color: #333333;
+}
+
+.plan-toggle-btn {
+    padding: 0.2rem 0.6rem;
+    font-size: 0.7rem;
+    font-weight: 500;
+    border-radius: 2.5rem;
+    border: 0;
+    background: transparent;
+    color: #707070;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.dark .plan-toggle-btn {
+    color: #999999;
+}
+
+.plan-toggle-btn.is-active {
+    background-color: #00bc91;
+    color: #ffffff;
+}
+
+.plan-price-box {
+    padding: 0 0 1.15rem;
+    margin-bottom: 1.15rem;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+.dark .plan-price-box {
+    border-bottom-color: #2d2e2f;
+}
+
+.plan-price-label {
+    display: block;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #707070;
+    margin-bottom: 0.25rem;
+}
+
+.dark .plan-price-label {
+    color: #888888;
+}
+
+.plan-price-value {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #00bc91;
+    line-height: 1.25;
+}
+
+.plan-features {
+    list-style: none;
+    margin: 0 0 1.5rem;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    flex: 1;
+}
+
+.plan-features li {
+    position: relative;
+    padding-inline-start: 1.35rem;
+    font-size: 0.82rem;
+    line-height: 1.55;
+    color: #555555;
+}
+
+.dark .plan-features li {
+    color: #b5b5b5;
+}
+
+.plan-features li::before {
+    content: "";
+    position: absolute;
+    inset-inline-start: 0.1rem;
+    top: 0.48rem;
+    width: 0.42rem;
+    height: 0.42rem;
+    border-radius: 9999px;
+    background-color: #00bc91;
+    opacity: 0.85;
+}
+
+/* Signature pill buttons matching "Validation" in Certificates */
+.plan-cta {
+    width: 100%;
+    padding: 0.72rem 1.25rem;
+    border-radius: 1.875rem;
+    border: 1px solid #00bc91;
+    background-color: transparent;
+    color: #00bc91;
+    font-size: 0.85rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+.plan-cta:hover {
+    background-color: #069c7a;
+    border-color: #069c7a;
+    color: #ffffff;
+}
+
+.plan-cta--primary {
+    background-color: #00bc91;
+    border-color: #00bc91;
+    color: #ffffff;
+}
+
+.plan-cta--primary:hover {
+    background-color: #069c7a;
+    border-color: #069c7a;
+    color: #ffffff;
+}
+
+/* Wide AI custom card */
+.ai-plan-card {
+    margin-top: 1.25rem;
+    display: grid;
+    grid-template-columns: 1fr 220px;
+    gap: 1.5rem;
+    align-items: center;
+    padding: 1.65rem 1.5rem;
+    border-radius: 1rem;
+    border: 1px solid #e8e8e8;
+    background-color: transparent;
+    transition: border-color 0.25s ease;
+}
+
+.dark .ai-plan-card {
+    border-color: #2d2e2f;
+    background-color: rgba(255, 255, 255, 0.012);
+}
+
+.ai-plan-card:hover {
+    border-color: rgba(0, 188, 145, 0.6);
+}
+
+@media (max-width: 767px) {
+    .ai-plan-card {
+        grid-template-columns: 1fr;
+    }
+}
+
+.ai-plan-features {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.55rem 1.25rem;
+    margin: 1rem 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+@media (max-width: 639px) {
+    .ai-plan-features {
+        grid-template-columns: 1fr;
+    }
+}
+
+.ai-plan-features li {
+    position: relative;
+    padding-inline-start: 1.35rem;
+    font-size: 0.82rem;
+    line-height: 1.55;
+    color: #555555;
+}
+
+.dark .ai-plan-features li {
+    color: #b5b5b5;
+}
+
+.ai-plan-features li::before {
+    content: "";
+    position: absolute;
+    inset-inline-start: 0.1rem;
+    top: 0.48rem;
+    width: 0.42rem;
+    height: 0.42rem;
+    border-radius: 9999px;
+    background-color: #00bc91;
+    opacity: 0.85;
+}
+
+.ai-plan-action {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    padding-inline-start: 1.5rem;
+    border-inline-start: 1px solid #e8e8e8;
+}
+
+.dark .ai-plan-action {
+    border-inline-start-color: #2d2e2f;
+}
+
+.ai-plan-action .plan-price-box {
+    border-bottom: 0;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+@media (max-width: 767px) {
+    .ai-plan-action {
+        padding-inline-start: 0;
+        border-inline-start: 0;
+        padding-top: 1.15rem;
+        border-top: 1px solid #e8e8e8;
+    }
+
+    .dark .ai-plan-action {
+        border-top-color: #2d2e2f;
+    }
+}
+
+.pricing-footnote {
+    margin-top: 1.15rem;
+    text-align: center;
+    font-size: 0.78rem;
+    color: #707070;
+    line-height: 1.65;
+}
+
+.dark .pricing-footnote {
+    color: #888888;
+}
+
+/* Consultation modal */
+.consult-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    background-color: rgba(15, 16, 17, 0.75);
+    backdrop-filter: blur(4px);
+}
+
+.consult-modal[hidden] {
+    display: none !important;
+}
+
+.consult-dialog {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    max-height: 92vh;
+    overflow-y: auto;
+    padding: 1.75rem;
+    border-radius: 1rem;
+    background-color: #ffffff;
+    border: 1px solid #e8e8e8;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+
+.dark .consult-dialog {
+    background-color: #212223;
+    border-color: #2d2e2f;
+}
+
+.consult-close {
+    position: absolute;
+    inset-inline-end: 1rem;
+    top: 1rem;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 9999px;
+    border: 1px solid #e8e8e8;
+    background-color: transparent;
+    color: #555555;
+    font-size: 1.15rem;
+    line-height: 1;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.dark .consult-close {
+    border-color: #333333;
+    color: #a3a3a3;
+}
+
+.consult-close:hover {
+    border-color: #00bc91;
+    color: #00bc91;
+}
+
+.consult-pill {
+    display: inline-flex;
+    padding: 0.25rem 0.75rem;
+    font-size: 0.72rem;
+    font-weight: 500;
+    border-radius: 2.5rem;
+    border: 1px solid rgba(0, 188, 145, 0.35);
+    background-color: rgba(0, 188, 145, 0.08);
+    color: #069c7a;
+    margin-bottom: 0.7rem;
+}
+
+.dark .consult-pill {
+    color: #00bc91;
+}
+
+.consult-title {
+    margin: 0;
+    font-size: 1.35rem;
+    font-weight: 600;
+    color: #18191a;
+}
+
+.dark .consult-title {
+    color: #ffffff;
+}
+
+.consult-desc {
+    margin: 0.35rem 0 1.25rem;
+    font-size: 0.84rem;
+    color: #707070;
+}
+
+.dark .consult-desc {
+    color: #999999;
+}
+
+.consult-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.85rem 1rem;
+}
+
+@media (max-width: 639px) {
+    .consult-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.consult-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.consult-field--full {
+    grid-column: 1 / -1;
+}
+
+.consult-field label {
+    font-size: 0.78rem;
+    font-weight: 500;
+    color: #333333;
+}
+
+.dark .consult-field label {
+    color: #d4d4d4;
+}
+
+.consult-field input,
+.consult-field select,
+.consult-field textarea {
+    width: 100%;
+    padding: 0.62rem 0.85rem;
+    font-size: 0.84rem;
+    border-radius: 0.65rem;
+    border: 1px solid #e0e0e0;
+    background-color: #ffffff;
+    color: #18191a;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dark .consult-field input,
+.dark .consult-field select,
+.dark .consult-field textarea {
+    border-color: #333333;
+    background-color: #18191a;
+    color: #ffffff;
+}
+
+.consult-field input:focus,
+.consult-field select:focus,
+.consult-field textarea:focus {
+    border-color: #00bc91;
+    box-shadow: 0 0 0 2px rgba(0, 188, 145, 0.16);
+}
+
+.consult-hp {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+.consult-check {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.8rem;
+    color: #555555;
+    cursor: pointer;
+}
+
+.dark .consult-check {
+    color: #b5b5b5;
+}
+
+.consult-status {
+    margin-top: 0.75rem;
+    padding: 0.6rem 0.85rem;
+    border-radius: 0.65rem;
+    font-size: 0.82rem;
+    line-height: 1.5;
+}
+
+.consult-status[hidden] {
+    display: none !important;
+}
+
+.consult-status--ok {
+    background-color: rgba(0, 188, 145, 0.12);
+    color: #059669;
+    border: 1px solid rgba(0, 188, 145, 0.35);
+}
+
+.dark .consult-status--ok {
+    color: #00bc91;
+}
+
+.consult-status--err {
+    background-color: rgba(239, 68, 68, 0.1);
+    color: #dc2626;
+    border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+.dark .consult-status--err {
+    color: #f87171;
+}
+
+.consult-submit {
+    margin-top: 1.1rem;
+    width: 100%;
+    padding: 0.78rem 1.25rem;
+    border-radius: 1.875rem;
+    border: 1px solid #00bc91;
+    background-color: #00bc91;
+    color: #ffffff;
+    font-size: 0.88rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.25s ease, border-color 0.25s ease, opacity 0.2s ease;
+}
+
+.consult-submit:hover {
+    background-color: #069c7a;
+    border-color: #069c7a;
+}
+
+.consult-submit:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}

@@ -60,3 +60,4 @@ Thumbs.db
 
 # Project local memory
 MEMORY.md
+.wrangler/

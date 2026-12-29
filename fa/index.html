@@ -25,6 +25,7 @@
 
     <!-- Site Favicon
     ================================================== -->
+    <link rel="icon" type="image/svg+xml" href="../assets/img/logo-sa.svg">
     <link rel="shortcut icon" href="../assets/img/favicon.png" sizes="any">
 
     <!-- All CSS Here
@@ -34,6 +35,8 @@
     <link rel="stylesheet" href="../assets/css/swiper-bundle.min.css">
     <link rel="stylesheet" href="../assets/css/style.min.css">
     <link rel="stylesheet" href="../assets/css/style.min-rtl.css">
+    <link rel="stylesheet" href="../assets/css/portfolio-extras.css">
+    <link rel="stylesheet" href="../assets/css/plans-contact.css">
 
 
 
@@ -159,6 +162,17 @@
                         </a>
                     </li>
                     <li data-scroll-nav="6" class="relative group">
+                        <a href="#pricing" class="flex items-center space-x-2 group">
+                            <span class="w-5 text-black dark:text-white group-[&.active]:text-theme">
+                                <i class="fal fa-tags"></i>
+                            </span>
+                            <span
+                                class="group-[&.active]:text-theme dark:group-[&.active]:text-white group-hover:text-theme transition-colors">
+                                تعرفه‌ها
+                            </span>
+                        </a>
+                    </li>
+                    <li data-scroll-nav="7" class="relative group">
                         <a href="#certificate" class="flex items-center space-x-2 group">
                             <span class="w-5 text-black dark:text-white group-[&.active]:text-theme">
                                 <i class="fal fa-medal"></i>
@@ -213,10 +227,10 @@
                         <a href="https://soheilabbasnia.ir"
                             class="w-36 h-36 mb-2.5 block mx-auto border-6 border-platinum dark:border-[#2f2f2f] overflow-hidden rounded-full *:w-full *:h-full *:rounded-full">
                             <!--Image for Dark Version -->
-                            <img src="../assets/img/user-sidebar-thumb.png" class="hidden dark:block "
+                            <img src="../assets/img/user-sidebar-thumb.webp" class="hidden dark:block "
                                 alt="Brown Reddick">
                             <!--Image for Light Version -->
-                            <!-- <img src="../assets/img/user-sidebar-thumb.png" class="dark:hidden" alt="Brown Reddick"> -->
+                            <!-- <img src="../assets/img/user-sidebar-thumb.webp" class="dark:hidden" alt="Brown Reddick"> -->
                         </a>
                         <h6 class="mb-1 text-lg font-semibold text-black dark:text-white name rtl:text-right">سهیل عباس
                             نیا</h6>
@@ -385,6 +399,16 @@
                             </a>
                         </li>
                         <li data-scroll-nav="6" class="group">
+                            <a href="#pricing"
+                                class="w-9 h-9 rounded-full flex-center group-[&.active]:bg-white dark:group-[&.active]:bg-metalBlack group-hover:bg-white dark:group-hover:bg-metalBlack transition-all duration-300 before:content-[attr(data-title)] before:absolute before:right-10 before:bg-white dark:before:bg-metalBlack before:text-sm text-theme dark:before:text-white before:px-4 before:py-2 before:rounded-md before:font-normal dark:before:font-light before:opacity-0 before:transition-all before:duration-200 group-hover:before:opacity-100 after:content-[''] after:absolute after:w-0 after:h-0 after:right-8 after:border-solid after:border-t-4 after:border-r-0 after:border-b-4 after:border-l-8 after:border-t-transparent after:border-r-transparent after:border-b-transparent after:border-l-white dark:after:border-l-metalBlack after:opacity-0 after:transition-all after:duration-200 group-hover:after:opacity-100"
+                                data-title="تعرفه‌ها">
+                                <span
+                                    class="text-black dark:text-white group-hover:text-theme group-[&.active]:text-theme">
+                                    <i class="fal fa-tags"></i>
+                                </span>
+                            </a>
+                        </li>
+                        <li data-scroll-nav="7" class="group">
                             <a href="#certificate"
                                 class="w-9 h-9 rounded-full flex-center group-[&.active]:bg-white dark:group-[&.active]:bg-metalBlack group-hover:bg-white dark:group-hover:bg-metalBlack transition-all duration-300 before:content-[attr(data-title)] before:absolute before:right-10 before:bg-white dark:before:bg-metalBlack before:text-sm text-theme dark:before:text-white before:px-4 before:py-2 before:rounded-md before:font-normal dark:before:font-light before:opacity-0 before:transition-all before:duration-200 group-hover:before:opacity-100 after:content-[''] after:absolute after:w-0 after:h-0 after:right-8 after:border-solid after:border-t-4 after:border-r-0 after:border-b-4 after:border-l-8 after:border-t-transparent after:border-r-transparent after:border-b-transparent after:border-l-white dark:after:border-l-metalBlack after:opacity-0 after:transition-all after:duration-200 group-hover:after:opacity-100"
                                 data-title="مدارک">
@@ -460,9 +484,7 @@
                                     <span class="text-theme font-bold">عباس‌نیا</span>
                                 </h1>
                                 <p>
-                                    من یک<span class="font-medium text-black dark:text-white/90"> کارآموز هوش مصنوعی
-                                    </span> و طراح سایت وردپرس هستم. همچنین دانشجوی رشته شبکه در دانشکده منتظری مشهد
-                                    هستم.
+                                    طراح و توسعه‌دهنده وب (وردپرس) و <span class="font-medium text-black dark:text-white/90">کارآموز هوش مصنوعی</span>. در کنار تحصیل در رشته شبکه، روی ساخت سایت‌های سریع، افزونه‌های اختصاصی و ابزارهای هوشمند کار می‌کنم.
                                 </p>
                                 <ul
                                     class="flex items-center mt-4 -mx-3 lg:mt-5 *:flex *:items-center *:mx-3 *:text-regular">
@@ -478,9 +500,9 @@
 
                             </div>
                             <div class="hero-image flex-[0_0_20.3rem] max-md:hidden">
-                                <!-- <img src="../assets/img/hero-img.png" style="border-radius: 16px;" class="dark:hidden"
+                                <!-- <img src="../assets/img/hero-img.webp" fetchpriority="high" decoding="async" style="border-radius: 16px;" class="dark:hidden"
                                     alt="Hero Image - Light Mode"> -->
-                                <img src="../assets/img/hero-img.png" style="border-radius: 16px;"
+                                <img src="../assets/img/hero-img.webp" fetchpriority="high" decoding="async" style="border-radius: 16px;"
                                     class="hidden dark:block" alt="Hero Image - Dark Mode">
                             </div>
                         </div>
@@ -506,10 +528,9 @@
                                 درباره <span class="font-semibold text-theme">من</span>
                             </h2>
                             <p class="max-w-xxl mt-4 md:mt-6 subtitle">
-                                سلام، من <span class="text-black dark:text-white">سهیلم</span>. الان در حال یادگیری و فعالیت در حوزه
-                                <span class="text-black dark:text-white">هوش مصنوعی</span> هستم. خودم رو یک کارآموز هوش
-                                مصنوعی می‌نامم. قبل از این حوزه، در حوزه‌های مختلفی مثل
-                                کدنویسی فرانت‌اند، وردپرس و شبکه کار کردم. در حال حاضر هم به عنوان طراح سایت و کارآموز هوش مصنوعی به صورت دورکاری با <a
+                                سلام، من <span class="text-black dark:text-white">سهیلم</span>؛ تمرکز فعلی من روی
+                                <span class="text-black dark:text-white">هوش مصنوعی</span>، طراحی وب و ساخت ابزارهای هوشمند است.
+                                پیش از این در حوزه‌های فرانت‌اند، وردپرس و شبکه فعالیت داشته‌ام و هم‌اکنون به‌عنوان طراح سایت و کارآموز هوش مصنوعی به‌صورت دورکاری با مجموعه <a
                                     href="https://msdigital.ir" target="_blank" rel="noopener noreferrer">خانوم دیجیتال</a> همکاری می‌کنم.
                             </p>
                         </div>
@@ -667,7 +688,7 @@
                                 <span class="font-semibold text-theme">خدمات</span> من
                             </h2>
                             <p class="max-w-xxl mt-4 md:mt-6 subtitle" style="width: 100%;">
-                                می‌تونم کمک کنم بیشتر درآمد داشته باشین!
+                                با طراحی دقیق و اتوماسیون هوشمند، فروش و سرعت کسب‌وکارتان را ارتقا می‌دهم.
                             </p>
                         </div>
 
@@ -759,7 +780,7 @@
                                 <span class="font-semibold text-theme">مهارت </span> های من
                             </h2>
                             <p class="max-w-xxl mt-4 md:mt-6 subtitle">
-                                یادگیرنده خوبی هستم!
+                                تکنولوژی‌ها و ابزارهایی که با آن‌ها کار می‌کنم.
                             </p>
                         </div>
                         <div
@@ -887,7 +908,7 @@
                                 <div class="swiper-wrapper *:space-y-5 *:text-center">
                                     <div class="swiper-slide">
                                         <div class="text-center icon">
-                                            <img src="../assets/img/skill/python.svg" style="width: 52px;"
+                                            <img loading="lazy" decoding="async" src="../assets/img/skill/python.svg" style="width: 52px;"
                                                 class="dark:grayscale" alt="Python">
                                         </div>
                                         <div class="progressCircle">
@@ -902,7 +923,7 @@
                                     </div>
                                     <div class="swiper-slide">
                                         <div class="text-center icon">
-                                            <img src="../assets/img/skill/ml.svg" style="width: 52px; height: 52px;"
+                                            <img loading="lazy" decoding="async" src="../assets/img/skill/ml.svg" style="width: 52px; height: 52px;"
                                                 class="dark:grayscale" alt="MachineLearning">
                                         </div>
                                         <div class="progressCircle">
@@ -917,7 +938,7 @@
                                     </div>
                                     <div class="swiper-slide">
                                         <div class="text-center icon">
-                                            <img src="../assets/img/skill/numpy.svg" style="width: 52px; height: 52px;"
+                                            <img loading="lazy" decoding="async" src="../assets/img/skill/numpy.svg" style="width: 52px; height: 52px;"
                                                 class="dark:grayscale" alt="MachineLearning">
                                         </div>
                                         <div class="progressCircle">
@@ -932,7 +953,7 @@
                                     </div>
                                     <div class="swiper-slide">
                                         <div class="text-center icon">
-                                            <img src="../assets/img/skill/pandas.svg" style="width: 52px; height: 52px;"
+                                            <img loading="lazy" decoding="async" src="../assets/img/skill/pandas.svg" style="width: 52px; height: 52px;"
                                                 class="dark:grayscale" alt="MachineLearning">
                                         </div>
                                         <div class="progressCircle">
@@ -947,7 +968,7 @@
                                     </div>
                                     <div class="swiper-slide">
                                         <div class="text-center icon">
-                                            <img src="../assets/img/skill/matplotlib.webp"
+                                            <img loading="lazy" decoding="async" src="../assets/img/skill/matplotlib.webp"
                                                 style="width: 52px; height: 52px;" class="dark:grayscale"
                                                 alt="MachineLearning">
                                         </div>
@@ -963,7 +984,7 @@
                                     </div>
                                     <div class="swiper-slide">
                                         <div class="text-center icon">
-                                            <img src="../assets/img/skill/network.png" style="width: 52px; height: 52px;"
+                                            <img loading="lazy" decoding="async" src="../assets/img/skill/network.webp" style="width: 52px; height: 52px;"
                                                 class="dark:grayscale" alt="Network">
                                         </div>
                                         <div class="progressCircle">
@@ -978,7 +999,7 @@
                                     </div>
                                     <div class="swiper-slide">
                                         <div class="text-center icon">
-                                            <img src="../assets/img/skill/html.svg" class="dark:grayscale" alt="HTML5">
+                                            <img loading="lazy" decoding="async" src="../assets/img/skill/html.svg" class="dark:grayscale" alt="HTML5">
                                         </div>
                                         <div class="progressCircle">
                                             <div class="relative w-32 h-32 mx-auto circle md:w-40 md:h-40"
@@ -992,7 +1013,7 @@
                                     </div>
                                     <div class="swiper-slide">
                                         <div class="text-center icon">
-                                            <img src="../assets/img/skill/css.svg" class="dark:grayscale" alt="CSS3">
+                                            <img loading="lazy" decoding="async" src="../assets/img/skill/css.svg" class="dark:grayscale" alt="CSS3">
                                         </div>
                                         <div class="progressCircle">
                                             <div class="relative w-32 h-32 mx-auto circle md:w-40 md:h-40"
@@ -1006,7 +1027,7 @@
                                     </div>
                                     <div class="swiper-slide">
                                         <div class="text-center icon">
-                                            <img src="../assets/img/skill/js.svg" class="dark:grayscale" alt="JavaScript">
+                                            <img loading="lazy" decoding="async" src="../assets/img/skill/js.svg" class="dark:grayscale" alt="JavaScript">
                                         </div>
                                         <div class="progressCircle">
                                             <div class="relative w-32 h-32 mx-auto circle md:w-40 md:h-40"
@@ -1020,7 +1041,7 @@
                                     </div>
                                     <div class="swiper-slide">
                                         <div class="text-center icon">
-                                            <img src="../assets/img/skill/wordpress.svg" style="width: 52px;"
+                                            <img loading="lazy" decoding="async" src="../assets/img/skill/wordpress.svg" style="width: 52px;"
                                                 class="dark:grayscale" alt="Wordpress">
                                         </div>
                                         <div class="progressCircle">
@@ -1086,7 +1107,7 @@
                                 <span class="font-semibold text-theme">تجربیات</span> کاری
                             </h2>
                             <p class="max-w-xl mt-4 md:mt-6 subtitle">
-                                چه چیز هایی تا الان تجربه کردم؟
+                                مسیر حرفه‌ای و همکاری‌های من تا امروز.
                             </p>
                         </div><!--./section-title-->
 
@@ -1239,7 +1260,7 @@
 
                         <div class="experience">
                             <ul
-                                class="space-y-5 md:spacery-11 relative md:before:content-[''] md:before:absolute md:before:right-64 md:before:border-r md:before:border-platinum md:dark:before:border-metalBlack md:before:h-[calc(100%_-1.5rem)] md:before:top-1/2 md:before:-translate-y-1/2 *:p-5 *:border *:rounded-xl md:*:flex max-md:*:space-y-2 *:border-platinum dark:*:border-metalBlack md:*:border-0 md:*:p-0 md:*:rounded-none">
+                                class="space-y-5 md:space-y-11 relative md:before:content-[''] md:before:absolute md:before:right-64 md:before:border-r md:before:border-platinum md:dark:before:border-metalBlack md:before:h-[calc(100%_-1.5rem)] md:before:top-1/2 md:before:-translate-y-1/2 *:p-5 *:border *:rounded-xl md:*:flex max-md:*:space-y-2 *:border-platinum dark:*:border-metalBlack md:*:border-0 md:*:p-0 md:*:rounded-none">
                                 <li>
                                     <div class="flex items-center justify-between  md:w-64 md:block">
                                         <h6
@@ -1285,20 +1306,54 @@
                             <i class="fal fa-tasks-alt text-theme"></i>
                             پروژه ها
                         </div>
-                        <div class="mb-8 mt-7 md:my-10 section-title">
+                        <div class="mb-6 mt-7 md:mt-10 md:mb-8 section-title">
                             <h2
                                 class="title text-[32px] md:text-4xl lg:text-5xl font-extralight text-black dark:text-white leading-1.27">
                                 <span class="font-semibold text-theme">پروژه</span> های من
                             </h2>
                             <p class="max-w-xxl mt-4 md:mt-6 subtitle">
-                                با پروژه ها و مشکلات مختلفی سروکار داشتم!
+                                پروژه‌های طراحی، ریدیزاین، پشتیبانی، بهینه‌سازی سرعت و ابزارهای فنی.
                             </p>
                         </div><!--./section-title-->
+                        <div class="portfolio-filters" role="group" aria-label="Filter projects">
+                                <button type="button" class="portfolio-filter-btn is-active" data-filter="all" aria-pressed="true">همه <span class="portfolio-filter-count"></span></button>
+                                <button type="button" class="portfolio-filter-btn" data-filter="design" aria-pressed="false">طراحی و ریدیزاین <span class="portfolio-filter-count"></span></button>
+                                <button type="button" class="portfolio-filter-btn" data-filter="support" aria-pressed="false">پشتیبانی <span class="portfolio-filter-count"></span></button>
+                                <button type="button" class="portfolio-filter-btn" data-filter="speed" aria-pressed="false">بهینه‌سازی سرعت <span class="portfolio-filter-count"></span></button>
+                                <button type="button" class="portfolio-filter-btn" data-filter="tools" aria-pressed="false">پلاگین و ابزار <span class="portfolio-filter-count"></span></button>
+                        </div>
                         <div class="experience">
                             <ul
-                                class="space-y-5 md:spacery-11 relative md:before:content-[''] md:before:absolute md:before:right-64 md:before:border-r md:before:border-platinum md:dark:before:border-metalBlack md:before:h-[calc(100%_-1.5rem)] md:before:top-1/2 md:before:-translate-y-1/2 *:p-5 *:border *:rounded-xl md:*:flex max-md:*:space-y-2 *:border-platinum dark:*:border-metalBlack md:*:border-0 md:*:p-0 md:*:rounded-none">
-                                <li>
-                                    <div class="flex items-center justify-between  md:w-64 md:block">
+                                class="space-y-5 md:space-y-11 relative md:before:content-[''] md:before:absolute md:before:right-64 md:before:border-r md:before:border-platinum md:dark:before:border-metalBlack md:before:h-[calc(100%_-1.5rem)] md:before:top-1/2 md:before:-translate-y-1/2 *:p-5 *:border *:rounded-xl md:*:flex max-md:*:space-y-2 *:border-platinum dark:*:border-metalBlack md:*:border-0 md:*:p-0 md:*:rounded-none">
+                                <li class="portfolio-item" data-categories="speed support">
+                                    <div class="flex items-center justify-between md:w-64 md:block">
+                                        <h6
+                                            class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
+                                            خانوم دیجیتال
+                                        </h6>
+                                        <p class="max-md:hidden text-[13px] md:text-sm text-theme pb-2">
+                                            دی 1405
+                                        </p>
+                                        <p class="text-[13px] md:text-sm text-theme pb-2">
+                                            وردپرس / ووکامرس
+                                        </p>
+                                    </div>
+                                    <div
+                                        class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
+                                        <h4
+                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-1">
+                                            <a href="https://parcheelize.ir/" class="transition duration-300 dark:hover:text-theme" target="_blank" rel="noopener noreferrer">Parcheelize.ir</a>
+                                        </h4>
+                                        <div class="portfolio-meta-row">
+                                            <span class="role-badge">بهینه‌سازی سرعت</span><span class="role-badge">رفع خطا</span><span class="status-pill status-pill--done">تکمیل‌شده</span>
+                                        </div>
+                                        <p>
+                                            ممیزی فنی، رفع خطای سراسری دیتابیس و بهینه‌سازی سرعت و عملکرد فروشگاه اینترنتی
+                                        </p>
+                                    </div>
+                                </li>
+                                <li class="portfolio-item" data-categories="support">
+                                    <div class="flex items-center justify-between md:w-64 md:block">
                                         <h6
                                             class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
                                             خانوم دیجیتال
@@ -1313,18 +1368,19 @@
                                     <div
                                         class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
                                         <h4
-                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-2.5">
-                                            <a href="https://charmaryaee.com/"
-                                                class="transition duration-300 dark:hover:text-theme"
-                                                target="_blank" rel="noopener noreferrer">Charmaryaee.com</a>
+                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-1">
+                                            <a href="https://charmaryaee.com/" class="transition duration-300 dark:hover:text-theme" target="_blank" rel="noopener noreferrer">Charmaryaee.com</a>
                                         </h4>
+                                        <div class="portfolio-meta-row">
+                                            <span class="role-badge">پشتیبانی</span><span class="status-pill status-pill--done">تکمیل‌شده</span>
+                                        </div>
                                         <p>
                                             پشتیبانی وب‌سایت
                                         </p>
                                     </div>
                                 </li>
-                                <li>
-                                    <div class="flex items-center justify-between  md:w-64 md:block">
+                                <li class="portfolio-item" data-categories="support">
+                                    <div class="flex items-center justify-between md:w-64 md:block">
                                         <h6
                                             class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
                                             خانوم دیجیتال
@@ -1339,406 +1395,19 @@
                                     <div
                                         class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
                                         <h4
-                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-2.5">
-                                            <a href="https://maniapharmad.com/"
-                                                class="transition duration-300 dark:hover:text-theme"
-                                                target="_blank" rel="noopener noreferrer">Maniapharmad.com</a>
+                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-1">
+                                            <a href="https://maniapharmad.com/" class="transition duration-300 dark:hover:text-theme" target="_blank" rel="noopener noreferrer">Maniapharmad.com</a>
                                         </h4>
+                                        <div class="portfolio-meta-row">
+                                            <span class="role-badge">پشتیبانی</span><span class="status-pill status-pill--done">تکمیل‌شده</span>
+                                        </div>
                                         <p>
                                             پشتیبانی وب‌سایت
                                         </p>
                                     </div>
                                 </li>
-                                <li>
-                                    <div class="flex items-center justify-between  md:w-64 md:block">
-                                        <h6
-                                            class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
-                                            خانوم دیجیتال
-                                        </h6>
-                                        <p class="max-md:hidden text-[13px] md:text-sm text-theme pb-2">
-                                            آذر 1405 - دی 1405
-                                        </p>
-                                        <p class="text-[13px] md:text-sm text-theme pb-2">
-                                            وردپرس
-                                        </p>
-                                    </div>
-                                    <div
-                                        class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
-                                        <h4
-                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-2.5">
-                                            <a href="https://sevenstyle.org/"
-                                                class="transition duration-300 dark:hover:text-theme"
-                                                target="_blank" rel="noopener noreferrer">Sevenstyle.org</a>
-                                        </h4>
-                                        <p>
-                                            ریدیزاین وب‌سایت
-                                        </p>
-                                    </div>
-                                </li>
-                                <li>
-                                    <div class="flex items-center justify-between  md:w-64 md:block">
-                                        <h6
-                                            class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
-                                            خانوم دیجیتال
-                                        </h6>
-                                        <p class="max-md:hidden text-[13px] md:text-sm text-theme pb-2">
-                                            آذر 1405 - اکنون
-                                        </p>
-                                        <p class="text-[13px] md:text-sm text-theme pb-2">
-                                            وردپرس
-                                        </p>
-                                    </div>
-                                    <div
-                                        class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
-                                        <h4
-                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-2.5">
-                                            <a href="https://msdigital.ir/"
-                                                class="transition duration-300 dark:hover:text-theme"
-                                                target="_blank" rel="noopener noreferrer">MsDigital.ir</a>
-                                        </h4>
-                                        <p>
-                                            پشتیبانی وب‌سایت
-                                        </p>
-                                    </div>
-                                </li>
-                                <li>
-                                    <div class="flex items-center justify-between  md:w-64 md:block">
-                                        <h6
-                                            class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
-                                            خانوم دیجیتال
-                                        </h6>
-                                        <p class="max-md:hidden text-[13px] md:text-sm text-theme pb-2">
-                                            آذر 1405 - اکنون
-                                        </p>
-                                        <p class="text-[13px] md:text-sm text-theme pb-2">
-                                            PHP / وب‌اپ
-                                        </p>
-                                    </div>
-                                    <div
-                                        class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
-                                        <h4
-                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-2.5">
-                                            <a href="https://panel.msdigital.ir/"
-                                                class="transition duration-300 dark:hover:text-theme"
-                                                target="_blank" rel="noopener noreferrer">MsDigital Panel</a>
-                                        </h4>
-                                        <p>
-                                            پنل کاربری و مدیریت یکپارچه برای کلیدهای API، لایسنس پلاگین‌ها، اعتبار و آپدیت خودکار
-                                        </p>
-                                    </div>
-                                </li>
-                                <li>
-                                    <div class="flex items-center justify-between  md:w-64 md:block">
-                                        <h6
-                                            class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
-                                            خانوم دیجیتال
-                                        </h6>
-                                        <p class="max-md:hidden text-[13px] md:text-sm text-theme pb-2">
-                                            آذر 1405 - اکنون
-                                        </p>
-                                        <p class="text-[13px] md:text-sm text-theme pb-2">
-                                            وردپرس
-                                        </p>
-                                    </div>
-                                    <div
-                                        class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
-                                        <h4
-                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-2.5">
-                                            <a href="https://landdigital.ir/"
-                                                class="transition duration-300 dark:hover:text-theme"
-                                                target="_blank" rel="noopener noreferrer">Landdigital.ir</a>
-                                        </h4>
-                                        <p>
-                                            طراحی سایت
-                                        </p>
-                                    </div>
-                                </li>
-                                <li>
-                                    <div class="flex items-center justify-between  md:w-64 md:block">
-                                        <h6
-                                            class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
-                                            خانوم دیجیتال
-                                        </h6>
-                                        <p class="max-md:hidden text-[13px] md:text-sm text-theme pb-2">
-                                            آذر 1405 - اکنون
-                                        </p>
-                                        <p class="text-[13px] md:text-sm text-theme pb-2">
-                                            وردپرس
-                                        </p>
-                                    </div>
-                                    <div
-                                        class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
-                                        <h4
-                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-2.5">
-                                            <a href="https://taranekabiri.com/"
-                                                class="transition duration-300 dark:hover:text-theme"
-                                                target="_blank" rel="noopener noreferrer">Taranekabiri.com</a>
-                                        </h4>
-                                        <p>
-                                            ریدیزاین سایت
-                                        </p>
-                                    </div>
-                                </li>
-                                <li>
-                                    <div class="flex items-center justify-between  md:w-64 md:block">
-                                        <h6
-                                            class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
-                                            شخصی
-                                        </h6>
-                                        <p class="max-md:hidden text-[13px] md:text-sm text-theme pb-2">
-                                            آذر 1405 - اکنون
-                                        </p>
-                                        <p class="text-[13px] md:text-sm text-theme pb-2">
-                                            بات تلگرام / Cloudflare
-                                        </p>
-                                    </div>
-                                    <div
-                                        class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
-                                        <h4
-                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-2.5">
-                                            <a href="https://github.com/soheilabbasnia/tech-market"
-                                                class="transition duration-300 dark:hover:text-theme"
-                                                target="_blank" rel="noopener noreferrer">TechMarket</a>
-                                        </h4>
-                                        <p>
-                                            پروژه فروش اشتراک AI بر پایه بات تلگرام
-                                        </p>
-                                    </div>
-                                </li>
-                                <li>
-                                    <div class="flex items-center justify-between  md:w-64 md:block">
-                                        <h6
-                                            class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
-                                            خانوم دیجیتال
-                                        </h6>
-                                        <p class="max-md:hidden text-[13px] md:text-sm text-theme pb-2">
-                                            آذر 1405 - اکنون
-                                        </p>
-                                        <p class="text-[13px] md:text-sm text-theme pb-2">
-                                            وردپرس / بات تلگرام
-                                        </p>
-                                    </div>
-                                    <div
-                                        class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
-                                        <h4
-                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-2.5">
-                                            <a href="https://github.com/soheilabbasnia/wc-c2c-telegram"
-                                                class="transition duration-300 dark:hover:text-theme"
-                                                target="_blank" rel="noopener noreferrer">WC Card to Card Telegram</a>
-                                        </h4>
-                                        <p>
-                                            درگاه کارت به کارت و ارسال اعلان به بات تلگرام
-                                        </p>
-                                    </div>
-                                </li>
-                                <li>
-                                    <div class="flex items-center justify-between  md:w-64 md:block">
-                                        <h6
-                                            class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
-                                            شخصی
-                                        </h6>
-                                        <p class="max-md:hidden text-[13px] md:text-sm text-theme pb-2">
-                                            آذر 1405 - اکنون
-                                        </p>
-                                        <p class="text-[13px] md:text-sm text-theme pb-2">
-                                            CLI / Cloudflare
-                                        </p>
-                                    </div>
-                                    <div
-                                        class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
-                                        <h4
-                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-2.5">
-                                            <a href="https://github.com/soheilabbasnia/remote-agy"
-                                                class="transition duration-300 dark:hover:text-theme"
-                                                target="_blank" rel="noopener noreferrer">remote-agy</a>
-                                        </h4>
-                                        <p>
-                                            پلتفرم همگام‌سازی گیت‌مانند و کنترل از راه دور Antigravity CLI بین سیستم لوکال و ماشین‌های ابری
-                                        </p>
-                                    </div>
-                                </li>
-                                <li>
-                                    <div class="flex items-center justify-between  md:w-64 md:block">
-                                        <h6
-                                            class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
-                                            خانوم دیجیتال
-                                        </h6>
-                                        <p class="max-md:hidden text-[13px] md:text-sm text-theme pb-2">
-                                            آذر 1405 - اکنون
-                                        </p>
-                                        <p class="text-[13px] md:text-sm text-theme pb-2">
-                                            وردپرس
-                                        </p>
-                                    </div>
-                                    <div
-                                        class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
-                                        <h4
-                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-2.5">
-                                            <a href="https://sarayeatr.com/"
-                                                class="transition duration-300 dark:hover:text-theme"
-                                                target="_blank" rel="noopener noreferrer">Sarayeatr.com</a>
-                                        </h4>
-                                        <p>
-                                            طراحی سایت
-                                        </p>
-                                    </div>
-                                </li>
-                                <li>
-                                    <div class="flex items-center justify-between  md:w-64 md:block">
-                                        <h6
-                                            class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
-                                            شخصی
-                                        </h6>
-                                        <p class="max-md:hidden text-[13px] md:text-sm text-theme pb-2">
-                                            آذر 1405 - اکنون
-                                        </p>
-                                        <p class="text-[13px] md:text-sm text-theme pb-2">
-                                            دسکتاپ / پایتون
-                                        </p>
-                                    </div>
-                                    <div
-                                        class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
-                                        <h4
-                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-2.5">
-                                            <a href="https://github.com/soheilabbasnia/optivision-desktop"
-                                                class="transition duration-300 dark:hover:text-theme"
-                                                target="_blank" rel="noopener noreferrer">OptiVision Desktop</a>
-                                        </h4>
-                                        <p>
-                                            بهینه‌ساز دسکتاپ سبک (GTK4 + Libadwaita) بر پایه FFmpeg برای فشرده‌سازی آفلاین تصاویر، ویدیوها و صوت با حجم هدف
-                                        </p>
-                                    </div>
-                                </li>
-                                <li>
-                                    <div class="flex items-center justify-between  md:w-64 md:block">
-                                        <h6
-                                            class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
-                                            شخصی
-                                        </h6>
-                                        <p class="max-md:hidden text-[13px] md:text-sm text-theme pb-2">
-                                            آبان 1405 - اکنون
-                                        </p>
-                                        <p class="text-[13px] md:text-sm text-theme pb-2">
-                                            هوش مصنوعی / وردپرس
-                                        </p>
-                                    </div>
-                                    <div
-                                        class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
-                                        <h4
-                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-2.5">
-                                            <a href="https://github.com/soheilabbasnia/wp-agent-skills"
-                                                class="transition duration-300 dark:hover:text-theme"
-                                                target="_blank" rel="noopener noreferrer">WP Agent Skills</a>
-                                        </h4>
-                                        <p>
-                                            مجموعه مهارت‌ها و قوانین مهندسی برای ایجنت‌های هوش مصنوعی در وردپرس، المنتور و ووکامرس
-                                        </p>
-                                    </div>
-                                </li>
-                                <li>
-                                    <div class="flex items-center justify-between  md:w-64 md:block">
-                                        <h6
-                                            class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
-                                            خانوم دیجیتال
-                                        </h6>
-                                        <p class="max-md:hidden text-[13px] md:text-sm text-theme pb-2">
-                                            مهر 1405 - اکنون
-                                        </p>
-                                        <p class="text-[13px] md:text-sm text-theme pb-2">
-                                            وردپرس / هوش مصنوعی
-                                        </p>
-                                    </div>
-                                    <div
-                                        class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
-                                        <h4
-                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-2.5">
-                                            Virtual Try-On
-                                        </h4>
-                                        <p>
-                                            پلاگین هوشمند اتاق پرو مجازی برای ووکامرس
-                                        </p>
-                                    </div>
-                                </li>
-                                <li>
-                                    <div class="flex items-center justify-between  md:w-64 md:block">
-                                        <h6
-                                            class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
-                                            خانوم دیجیتال
-                                        </h6>
-                                        <p class="max-md:hidden text-[13px] md:text-sm text-theme pb-2">
-                                            مهر 1405 - آذر 1405
-                                        </p>
-                                        <p class="text-[13px] md:text-sm text-theme pb-2">
-                                            وردپرس
-                                        </p>
-                                    </div>
-                                    <div
-                                        class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
-                                        <h4
-                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-2.5">
-                                            <a href="https://jeanato.ir/"
-                                                class="transition duration-300 dark:hover:text-theme"
-                                                target="_blank" rel="noopener noreferrer">Jeanato.ir</a>
-                                        </h4>
-                                        <p>
-                                            طراحی وب‌سایت طبق خواسته‌های کارفرما
-                                        </p>
-                                    </div>
-                                </li>
-                                <li>
-                                    <div class="flex items-center justify-between  md:w-64 md:block">
-                                        <h6
-                                            class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
-                                            خانوم دیجیتال
-                                        </h6>
-                                        <p class="max-md:hidden text-[13px] md:text-sm text-theme pb-2">
-                                            مهر 1405 - اکنون
-                                        </p>
-                                        <p class="text-[13px] md:text-sm text-theme pb-2">
-                                            وردپرس
-                                        </p>
-                                    </div>
-                                    <div
-                                        class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
-                                        <h4
-                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-2.5">
-                                            <a href="https://irshrae.ir/"
-                                                class="transition duration-300 dark:hover:text-theme"
-                                                target="_blank" rel="noopener noreferrer">Irshrae.ir</a>
-                                        </h4>
-                                        <p>
-                                            پشتیبانی وب‌سایت
-                                        </p>
-                                    </div>
-                                </li>
-                                <li>
-                                    <div class="flex items-center justify-between  md:w-64 md:block">
-                                        <h6
-                                            class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
-                                            خانوم دیجیتال
-                                        </h6>
-                                        <p class="max-md:hidden text-[13px] md:text-sm text-theme pb-2">
-                                            مهر 1405 - اکنون
-                                        </p>
-                                        <p class="text-[13px] md:text-sm text-theme pb-2">
-                                            وردپرس
-                                        </p>
-                                    </div>
-                                    <div
-                                        class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
-                                        <h4
-                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-2.5">
-                                            <a href="https://mahanaco.com/"
-                                                class="transition duration-300 dark:hover:text-theme"
-                                                target="_blank" rel="noopener noreferrer">Mahanaco.com</a>
-                                        </h4>
-                                        <p>
-                                            پشتیبانی وب‌سایت
-                                        </p>
-                                    </div>
-                                </li>
-                                <li>
-                                    <div class="flex items-center justify-between  md:w-64 md:block">
+                                <li class="portfolio-item" data-categories="design support">
+                                    <div class="flex items-center justify-between md:w-64 md:block">
                                         <h6
                                             class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
                                             خانوم دیجیتال
@@ -1753,44 +1422,21 @@
                                     <div
                                         class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
                                         <h4
-                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-2.5">
-                                            <a href="https://sevenstyle.org/"
-                                                class="transition duration-300 dark:hover:text-theme"
-                                                target="_blank" rel="noopener noreferrer">Sevenstyle.org</a>
+                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-1">
+                                            <a href="https://sevenstyle.org/" class="transition duration-300 dark:hover:text-theme" target="_blank" rel="noopener noreferrer">Sevenstyle.org</a>
                                         </h4>
-                                        <p>
-                                            پشتیبانی وب‌سایت و اضافه کردن محصولات
-                                        </p>
+                                        <div class="portfolio-meta-row">
+                                            <span class="role-badge">ریدیزاین</span><span class="role-badge">پشتیبانی</span><span class="status-pill status-pill--active">در حال پشتیبانی</span>
+                                        </div>
+                                        <ul class="phase-timeline">
+                                            <li><span class="phase-date">شهریور 1405 - آذر 1405:</span>پشتیبانی وب‌سایت</li>
+                                            <li><span class="phase-date">آذر 1405:</span>ریدیزاین کامل وب‌سایت</li>
+                                            <li><span class="phase-date">آذر 1405 - اکنون:</span>پشتیبانی و نگهداری مستمر</li>
+                                        </ul>
                                     </div>
                                 </li>
-                                <li>
-                                    <div class="flex items-center justify-between  md:w-64 md:block">
-                                        <h6
-                                            class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
-                                            خانوم دیجیتال
-                                        </h6>
-                                        <p class="max-md:hidden text-[13px] md:text-sm text-theme pb-2">
-                                            مرداد 1405 - آذر 1405
-                                        </p>
-                                        <p class="text-[13px] md:text-sm text-theme pb-2">
-                                            وردپرس
-                                        </p>
-                                    </div>
-                                    <div
-                                        class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
-                                        <h4
-                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-2.5">
-                                            <a href="https://msdigital.ir/"
-                                                class="transition duration-300 dark:hover:text-theme"
-                                                target="_blank" rel="noopener noreferrer">MsDigital.ir</a>
-                                        </h4>
-                                        <p>
-                                            نصب وردپرس و پیاده‌سازی با المنتور
-                                        </p>
-                                    </div>
-                                </li>
-                                <li>
-                                    <div class="flex items-center justify-between  md:w-64 md:block">
+                                <li class="portfolio-item" data-categories="design support">
+                                    <div class="flex items-center justify-between md:w-64 md:block">
                                         <h6
                                             class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
                                             خانوم دیجیتال
@@ -1805,18 +1451,375 @@
                                     <div
                                         class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
                                         <h4
-                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-2.5">
-                                            <a href="https://mosiuparche.com/"
-                                                class="transition duration-300 dark:hover:text-theme"
-                                                target="_blank" rel="noopener noreferrer">Mosiuparche.com</a>
+                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-1">
+                                            <a href="https://msdigital.ir/" class="transition duration-300 dark:hover:text-theme" target="_blank" rel="noopener noreferrer">MsDigital.ir</a>
                                         </h4>
+                                        <div class="portfolio-meta-row">
+                                            <span class="role-badge">طراحی سایت</span><span class="role-badge">پشتیبانی</span><span class="status-pill status-pill--active">در حال پشتیبانی</span>
+                                        </div>
+                                        <ul class="phase-timeline">
+                                            <li><span class="phase-date">مرداد 1405 - آذر 1405:</span>نصب وردپرس و پیاده‌سازی با المنتور</li>
+                                            <li><span class="phase-date">آذر 1405 - اکنون:</span>پشتیبانی وب‌سایت</li>
+                                        </ul>
+                                    </div>
+                                </li>
+                                <li class="portfolio-item" data-categories="tools">
+                                    <div class="flex items-center justify-between md:w-64 md:block">
+                                        <h6
+                                            class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
+                                            خانوم دیجیتال
+                                        </h6>
+                                        <p class="max-md:hidden text-[13px] md:text-sm text-theme pb-2">
+                                            آذر 1405 - اکنون
+                                        </p>
+                                        <p class="text-[13px] md:text-sm text-theme pb-2">
+                                            PHP / وب‌اپ
+                                        </p>
+                                    </div>
+                                    <div
+                                        class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
+                                        <h4
+                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-1">
+                                            <a href="https://panel.msdigital.ir/" class="transition duration-300 dark:hover:text-theme" target="_blank" rel="noopener noreferrer">MsDigital Panel</a>
+                                        </h4>
+                                        <div class="portfolio-meta-row">
+                                            <span class="role-badge">وب‌اپ</span><span class="role-badge">بک‌اند</span><span class="status-pill status-pill--active">در حال توسعه</span>
+                                        </div>
                                         <p>
-                                            نصب وردپرس و پیاده‌سازی از روی طرح فیگما
+                                            پنل کاربری و مدیریت یکپارچه برای کلیدهای API، لایسنس پلاگین‌ها، اعتبار و آپدیت خودکار
                                         </p>
                                     </div>
                                 </li>
-                                <li>
-                                    <div class="flex items-center justify-between  md:w-64 md:block">
+                                <li class="portfolio-item" data-categories="design support">
+                                    <div class="flex items-center justify-between md:w-64 md:block">
+                                        <h6
+                                            class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
+                                            خانوم دیجیتال
+                                        </h6>
+                                        <p class="max-md:hidden text-[13px] md:text-sm text-theme pb-2">
+                                            آذر 1405 - اکنون
+                                        </p>
+                                        <p class="text-[13px] md:text-sm text-theme pb-2">
+                                            وردپرس
+                                        </p>
+                                    </div>
+                                    <div
+                                        class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
+                                        <h4
+                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-1">
+                                            <a href="https://landdigital.ir/" class="transition duration-300 dark:hover:text-theme" target="_blank" rel="noopener noreferrer">Landdigital.ir</a>
+                                        </h4>
+                                        <div class="portfolio-meta-row">
+                                            <span class="role-badge">طراحی سایت</span><span class="role-badge">پشتیبانی</span><span class="status-pill status-pill--active">در حال پشتیبانی</span>
+                                        </div>
+                                        <ul class="phase-timeline">
+                                            <li><span class="phase-date">آذر 1405:</span>طراحی وب‌سایت</li>
+                                            <li><span class="phase-date">آذر 1405 - اکنون:</span>پشتیبانی وب‌سایت</li>
+                                        </ul>
+                                    </div>
+                                </li>
+                                <li class="portfolio-item" data-categories="design support">
+                                    <div class="flex items-center justify-between md:w-64 md:block">
+                                        <h6
+                                            class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
+                                            خانوم دیجیتال
+                                        </h6>
+                                        <p class="max-md:hidden text-[13px] md:text-sm text-theme pb-2">
+                                            آذر 1405 - اکنون
+                                        </p>
+                                        <p class="text-[13px] md:text-sm text-theme pb-2">
+                                            وردپرس
+                                        </p>
+                                    </div>
+                                    <div
+                                        class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
+                                        <h4
+                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-1">
+                                            <a href="https://taranekabiri.com/" class="transition duration-300 dark:hover:text-theme" target="_blank" rel="noopener noreferrer">Taranekabiri.com</a>
+                                        </h4>
+                                        <div class="portfolio-meta-row">
+                                            <span class="role-badge">ریدیزاین</span><span class="role-badge">پشتیبانی</span><span class="status-pill status-pill--active">در حال پشتیبانی</span>
+                                        </div>
+                                        <ul class="phase-timeline">
+                                            <li><span class="phase-date">آذر 1405:</span>ریدیزاین وب‌سایت</li>
+                                            <li><span class="phase-date">آذر 1405 - اکنون:</span>پشتیبانی وب‌سایت</li>
+                                        </ul>
+                                    </div>
+                                </li>
+                                <li class="portfolio-item" data-categories="design">
+                                    <div class="flex items-center justify-between md:w-64 md:block">
+                                        <h6
+                                            class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
+                                            خانوم دیجیتال
+                                        </h6>
+                                        <p class="max-md:hidden text-[13px] md:text-sm text-theme pb-2">
+                                            آذر 1405 - اکنون
+                                        </p>
+                                        <p class="text-[13px] md:text-sm text-theme pb-2">
+                                            وردپرس
+                                        </p>
+                                    </div>
+                                    <div
+                                        class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
+                                        <h4
+                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-1">
+                                            <a href="https://sarayeatr.com/" class="transition duration-300 dark:hover:text-theme" target="_blank" rel="noopener noreferrer">Sarayeatr.com</a>
+                                        </h4>
+                                        <div class="portfolio-meta-row">
+                                            <span class="role-badge">طراحی سایت</span><span class="role-badge">انتقال دامنه</span><span class="status-pill status-pill--active">در حال طراحی</span>
+                                        </div>
+                                        <ul class="phase-timeline">
+                                            <li><span class="phase-date">فاز اول:</span>طراحی اولیه فروشگاه با نام «عطر مشهد» (atremashhad.ir)</li>
+                                            <li><span class="phase-date">فاز دوم:</span>انتقال کامل به دامنه و برند «سرای عطر» (sarayeatr.com)</li>
+                                        </ul>
+                                    </div>
+                                </li>
+                                <li class="portfolio-item" data-categories="tools">
+                                    <div class="flex items-center justify-between md:w-64 md:block">
+                                        <h6
+                                            class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
+                                            خانوم دیجیتال
+                                        </h6>
+                                        <p class="max-md:hidden text-[13px] md:text-sm text-theme pb-2">
+                                            آذر 1405 - دی 1405
+                                        </p>
+                                        <p class="text-[13px] md:text-sm text-theme pb-2">
+                                            وردپرس / بات تلگرام
+                                        </p>
+                                    </div>
+                                    <div
+                                        class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
+                                        <h4
+                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-1">
+                                            Order Notification for Telegram Bot
+                                        </h4>
+                                        <div class="portfolio-meta-row">
+                                            <span class="role-badge">پلاگین وردپرس</span><span class="role-badge">بات تلگرام</span><span class="status-pill status-pill--done">تکمیل‌شده</span>
+                                        </div>
+                                        <p>
+                                            افزونه ووکامرس برای ارسال لحظه‌ای اعلان سفارش جدید و تغییر وضعیت سفارش‌ها به بات تلگرام (چت، گروه یا کانال) با پشتیبانی از تاریخ شمسی و HPOS
+                                        </p>
+                                    </div>
+                                </li>
+                                <li class="portfolio-item" data-categories="tools">
+                                    <div class="flex items-center justify-between md:w-64 md:block">
+                                        <h6
+                                            class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
+                                            خانوم دیجیتال
+                                        </h6>
+                                        <p class="max-md:hidden text-[13px] md:text-sm text-theme pb-2">
+                                            آذر 1405 - دی 1405
+                                        </p>
+                                        <p class="text-[13px] md:text-sm text-theme pb-2">
+                                            وردپرس / بات تلگرام
+                                        </p>
+                                    </div>
+                                    <div
+                                        class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
+                                        <h4
+                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-1">
+                                            <a href="https://github.com/soheilabbasnia/wc-c2c-telegram" class="transition duration-300 dark:hover:text-theme" target="_blank" rel="noopener noreferrer">WC Card to Card Telegram</a>
+                                        </h4>
+                                        <div class="portfolio-meta-row">
+                                            <span class="role-badge">پلاگین وردپرس</span><span class="role-badge">بات تلگرام</span><span class="status-pill status-pill--done">تکمیل‌شده</span>
+                                        </div>
+                                        <p>
+                                            درگاه کارت به کارت و ارسال اعلان به بات تلگرام
+                                        </p>
+                                    </div>
+                                </li>
+                                <li class="portfolio-item" data-categories="tools">
+                                    <div class="flex items-center justify-between md:w-64 md:block">
+                                        <h6
+                                            class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
+                                            شخصی
+                                        </h6>
+                                        <p class="max-md:hidden text-[13px] md:text-sm text-theme pb-2">
+                                            آذر 1405
+                                        </p>
+                                        <p class="text-[13px] md:text-sm text-theme pb-2">
+                                            بات تلگرام / Cloudflare
+                                        </p>
+                                    </div>
+                                    <div
+                                        class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
+                                        <h4
+                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-1">
+                                            <a href="https://github.com/soheilabbasnia/tech-market" class="transition duration-300 dark:hover:text-theme" target="_blank" rel="noopener noreferrer">TechMarket</a>
+                                        </h4>
+                                        <div class="portfolio-meta-row">
+                                            <span class="role-badge">بات تلگرام</span><span class="role-badge">Cloudflare</span><span class="status-pill status-pill--done">تکمیل‌شده</span>
+                                        </div>
+                                        <p>
+                                            پروژه فروش اشتراک AI بر پایه بات تلگرام
+                                        </p>
+                                    </div>
+                                </li>
+                                <li class="portfolio-item" data-categories="tools">
+                                    <div class="flex items-center justify-between md:w-64 md:block">
+                                        <h6
+                                            class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
+                                            شخصی
+                                        </h6>
+                                        <p class="max-md:hidden text-[13px] md:text-sm text-theme pb-2">
+                                            آذر 1405 - اکنون
+                                        </p>
+                                        <p class="text-[13px] md:text-sm text-theme pb-2">
+                                            CLI / Cloudflare
+                                        </p>
+                                    </div>
+                                    <div
+                                        class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
+                                        <h4
+                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-1">
+                                            <a href="https://github.com/soheilabbasnia/remote-agy" class="transition duration-300 dark:hover:text-theme" target="_blank" rel="noopener noreferrer">remote-agy</a>
+                                        </h4>
+                                        <div class="portfolio-meta-row">
+                                            <span class="role-badge">CLI</span><span class="role-badge">Cloudflare</span><span class="status-pill status-pill--active">در حال توسعه</span>
+                                        </div>
+                                        <p>
+                                            پلتفرم همگام‌سازی گیت‌مانند و کنترل از راه دور Antigravity CLI بین سیستم لوکال و ماشین‌های ابری
+                                        </p>
+                                    </div>
+                                </li>
+                                <li class="portfolio-item" data-categories="tools">
+                                    <div class="flex items-center justify-between md:w-64 md:block">
+                                        <h6
+                                            class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
+                                            شخصی
+                                        </h6>
+                                        <p class="max-md:hidden text-[13px] md:text-sm text-theme pb-2">
+                                            آذر 1405 - اکنون
+                                        </p>
+                                        <p class="text-[13px] md:text-sm text-theme pb-2">
+                                            دسکتاپ / پایتون
+                                        </p>
+                                    </div>
+                                    <div
+                                        class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
+                                        <h4
+                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-1">
+                                            <a href="https://github.com/soheilabbasnia/optivision-desktop" class="transition duration-300 dark:hover:text-theme" target="_blank" rel="noopener noreferrer">OptiVision Desktop</a>
+                                        </h4>
+                                        <div class="portfolio-meta-row">
+                                            <span class="role-badge">اپ دسکتاپ</span><span class="role-badge">پایتون</span><span class="status-pill status-pill--active">فعال</span>
+                                        </div>
+                                        <p>
+                                            بهینه‌ساز دسکتاپ سبک (GTK4 + Libadwaita) بر پایه FFmpeg برای فشرده‌سازی آفلاین تصاویر، ویدیوها و صوت با حجم هدف
+                                        </p>
+                                    </div>
+                                </li>
+                                <li class="portfolio-item" data-categories="tools">
+                                    <div class="flex items-center justify-between md:w-64 md:block">
+                                        <h6
+                                            class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
+                                            شخصی
+                                        </h6>
+                                        <p class="max-md:hidden text-[13px] md:text-sm text-theme pb-2">
+                                            آبان 1405 - آذر 1405
+                                        </p>
+                                        <p class="text-[13px] md:text-sm text-theme pb-2">
+                                            هوش مصنوعی / وردپرس
+                                        </p>
+                                    </div>
+                                    <div
+                                        class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
+                                        <h4
+                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-1">
+                                            <a href="https://github.com/soheilabbasnia/wp-agent-skills" class="transition duration-300 dark:hover:text-theme" target="_blank" rel="noopener noreferrer">WP Agent Skills</a>
+                                        </h4>
+                                        <div class="portfolio-meta-row">
+                                            <span class="role-badge">هوش مصنوعی</span><span class="role-badge">وردپرس</span><span class="status-pill status-pill--done">تکمیل‌شده</span>
+                                        </div>
+                                        <p>
+                                            مجموعه مهارت‌ها و قوانین مهندسی برای ایجنت‌های هوش مصنوعی در وردپرس، المنتور و ووکامرس
+                                        </p>
+                                    </div>
+                                </li>
+                                <li class="portfolio-item" data-categories="tools">
+                                    <div class="flex items-center justify-between md:w-64 md:block">
+                                        <h6
+                                            class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
+                                            خانوم دیجیتال
+                                        </h6>
+                                        <p class="max-md:hidden text-[13px] md:text-sm text-theme pb-2">
+                                            مهر 1405 - دی 1405
+                                        </p>
+                                        <p class="text-[13px] md:text-sm text-theme pb-2">
+                                            وردپرس / هوش مصنوعی
+                                        </p>
+                                    </div>
+                                    <div
+                                        class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
+                                        <h4
+                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-1">
+                                            Virtual Try-On
+                                        </h4>
+                                        <div class="portfolio-meta-row">
+                                            <span class="role-badge">پلاگین وردپرس</span><span class="role-badge">هوش مصنوعی</span><span class="status-pill status-pill--done">تکمیل‌شده</span>
+                                        </div>
+                                        <p>
+                                            پلاگین هوشمند اتاق پرو مجازی برای ووکامرس
+                                        </p>
+                                    </div>
+                                </li>
+                                <li class="portfolio-item" data-categories="design">
+                                    <div class="flex items-center justify-between md:w-64 md:block">
+                                        <h6
+                                            class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
+                                            خانوم دیجیتال
+                                        </h6>
+                                        <p class="max-md:hidden text-[13px] md:text-sm text-theme pb-2">
+                                            مهر 1405 - آذر 1405
+                                        </p>
+                                        <p class="text-[13px] md:text-sm text-theme pb-2">
+                                            وردپرس
+                                        </p>
+                                    </div>
+                                    <div
+                                        class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
+                                        <h4
+                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-1">
+                                            <a href="https://jeanato.ir/" class="transition duration-300 dark:hover:text-theme" target="_blank" rel="noopener noreferrer">Jeanato.ir</a>
+                                        </h4>
+                                        <div class="portfolio-meta-row">
+                                            <span class="role-badge">طراحی سایت</span><span class="status-pill status-pill--done">تکمیل‌شده</span>
+                                        </div>
+                                        <p>
+                                            طراحی وب‌سایت طبق خواسته‌های کارفرما
+                                        </p>
+                                    </div>
+                                </li>
+                                <li class="portfolio-item" data-categories="design support">
+                                    <div class="flex items-center justify-between md:w-64 md:block">
+                                        <h6
+                                            class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
+                                            خانوم دیجیتال
+                                        </h6>
+                                        <p class="max-md:hidden text-[13px] md:text-sm text-theme pb-2">
+                                            شهریور 1405 - اکنون
+                                        </p>
+                                        <p class="text-[13px] md:text-sm text-theme pb-2">
+                                            وردپرس
+                                        </p>
+                                    </div>
+                                    <div
+                                        class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
+                                        <h4
+                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-1">
+                                            <a href="https://irshrae.ir/" class="transition duration-300 dark:hover:text-theme" target="_blank" rel="noopener noreferrer">Irshrae.ir</a>
+                                        </h4>
+                                        <div class="portfolio-meta-row">
+                                            <span class="role-badge">طراحی سایت</span><span class="role-badge">پشتیبانی</span><span class="status-pill status-pill--active">در حال پشتیبانی</span>
+                                        </div>
+                                        <ul class="phase-timeline">
+                                            <li><span class="phase-date">شهریور 1405 - مهر 1405:</span>پیاده‌سازی از روی طرح فیگما</li>
+                                            <li><span class="phase-date">مهر 1405 - اکنون:</span>پشتیبانی وب‌سایت</li>
+                                        </ul>
+                                    </div>
+                                </li>
+                                <li class="portfolio-item" data-categories="design support">
+                                    <div class="flex items-center justify-between md:w-64 md:block">
                                         <h6
                                             class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
                                             خانوم دیجیتال
@@ -1831,18 +1834,75 @@
                                     <div
                                         class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
                                         <h4
-                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-2.5">
-                                            <a href="https://carlosanat.com/"
-                                                class="transition duration-300 dark:hover:text-theme"
-                                                target="_blank" rel="noopener noreferrer">Carlosanat.com</a>
+                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-1">
+                                            <a href="https://mahanaco.com/" class="transition duration-300 dark:hover:text-theme" target="_blank" rel="noopener noreferrer">Mahanaco.com</a>
                                         </h4>
+                                        <div class="portfolio-meta-row">
+                                            <span class="role-badge">طراحی سایت</span><span class="role-badge">پشتیبانی</span><span class="status-pill status-pill--active">در حال پشتیبانی</span>
+                                        </div>
+                                        <ul class="phase-timeline">
+                                            <li><span class="phase-date">مرداد 1405 - مهر 1405:</span>نصب وردپرس و پیاده‌سازی از روی طرح</li>
+                                            <li><span class="phase-date">مهر 1405 - اکنون:</span>پشتیبانی وب‌سایت</li>
+                                        </ul>
+                                    </div>
+                                </li>
+                                <li class="portfolio-item" data-categories="design support">
+                                    <div class="flex items-center justify-between md:w-64 md:block">
+                                        <h6
+                                            class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
+                                            خانوم دیجیتال
+                                        </h6>
+                                        <p class="max-md:hidden text-[13px] md:text-sm text-theme pb-2">
+                                            مرداد 1405 - اکنون
+                                        </p>
+                                        <p class="text-[13px] md:text-sm text-theme pb-2">
+                                            وردپرس
+                                        </p>
+                                    </div>
+                                    <div
+                                        class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
+                                        <h4
+                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-1">
+                                            <a href="https://mosiuparche.com/" class="transition duration-300 dark:hover:text-theme" target="_blank" rel="noopener noreferrer">Mosiuparche.com</a>
+                                        </h4>
+                                        <div class="portfolio-meta-row">
+                                            <span class="role-badge">طراحی سایت</span><span class="role-badge">پشتیبانی</span><span class="status-pill status-pill--active">در حال پشتیبانی</span>
+                                        </div>
+                                        <ul class="phase-timeline">
+                                            <li><span class="phase-date">مرداد 1405 - آذر 1405:</span>نصب وردپرس و پیاده‌سازی از روی طرح فیگما</li>
+                                            <li><span class="phase-date">آذر 1405 - اکنون:</span>پشتیبانی وب‌سایت</li>
+                                        </ul>
+                                    </div>
+                                </li>
+                                <li class="portfolio-item" data-categories="support">
+                                    <div class="flex items-center justify-between md:w-64 md:block">
+                                        <h6
+                                            class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
+                                            خانوم دیجیتال
+                                        </h6>
+                                        <p class="max-md:hidden text-[13px] md:text-sm text-theme pb-2">
+                                            مرداد 1405 - اکنون
+                                        </p>
+                                        <p class="text-[13px] md:text-sm text-theme pb-2">
+                                            وردپرس
+                                        </p>
+                                    </div>
+                                    <div
+                                        class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
+                                        <h4
+                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-1">
+                                            <a href="https://carlosanat.com/" class="transition duration-300 dark:hover:text-theme" target="_blank" rel="noopener noreferrer">Carlosanat.com</a>
+                                        </h4>
+                                        <div class="portfolio-meta-row">
+                                            <span class="role-badge">پشتیبانی</span><span class="status-pill status-pill--active">در حال پشتیبانی</span>
+                                        </div>
                                         <p>
                                             پشتیبانی وب‌سایت و اضافه کردن بخش‌های سفارشی
                                         </p>
                                     </div>
                                 </li>
-                                <li>
-                                    <div class="flex items-center justify-between  md:w-64 md:block">
+                                <li class="portfolio-item" data-categories="support">
+                                    <div class="flex items-center justify-between md:w-64 md:block">
                                         <h6
                                             class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
                                             خانوم دیجیتال
@@ -1857,18 +1917,19 @@
                                     <div
                                         class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
                                         <h4
-                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-2.5">
-                                            <a href="https://gescool.ir/"
-                                                class="transition duration-300 dark:hover:text-theme"
-                                                target="_blank" rel="noopener noreferrer">Gescool.ir</a>
+                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-1">
+                                            <a href="https://gescool.ir/" class="transition duration-300 dark:hover:text-theme" target="_blank" rel="noopener noreferrer">Gescool.ir</a>
                                         </h4>
+                                        <div class="portfolio-meta-row">
+                                            <span class="role-badge">پشتیبانی</span><span class="status-pill status-pill--active">در حال پشتیبانی</span>
+                                        </div>
                                         <p>
                                             پشتیبانی وب‌سایت و اضافه کردن بخش‌های سفارشی
                                         </p>
                                     </div>
                                 </li>
-                                <li>
-                                    <div class="flex items-center justify-between  md:w-64 md:block">
+                                <li class="portfolio-item" data-categories="support">
+                                    <div class="flex items-center justify-between md:w-64 md:block">
                                         <h6
                                             class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
                                             خانوم دیجیتال
@@ -1883,18 +1944,19 @@
                                     <div
                                         class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
                                         <h4
-                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-2.5">
-                                            <a href="https://dinabluesea.com/"
-                                                class="transition duration-300 dark:hover:text-theme"
-                                                target="_blank" rel="noopener noreferrer">Dinabluesea.com</a>
+                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-1">
+                                            <a href="https://dinabluesea.com/" class="transition duration-300 dark:hover:text-theme" target="_blank" rel="noopener noreferrer">Dinabluesea.com</a>
                                         </h4>
+                                        <div class="portfolio-meta-row">
+                                            <span class="role-badge">پشتیبانی</span><span class="status-pill status-pill--active">در حال پشتیبانی</span>
+                                        </div>
                                         <p>
                                             پشتیبانی وب‌سایت و ویرایش برخی بخش‌ها
                                         </p>
                                     </div>
                                 </li>
-                                <li>
-                                    <div class="flex items-center justify-between  md:w-64 md:block">
+                                <li class="portfolio-item" data-categories="tools">
+                                    <div class="flex items-center justify-between md:w-64 md:block">
                                         <h6
                                             class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
                                             شخصی
@@ -1903,74 +1965,25 @@
                                             شهریور 1405 - آبان 1405
                                         </p>
                                         <p class="text-[13px] md:text-sm text-theme pb-2">
-                                            برنامه نویسی وب
+                                            برنامه‌نویسی وب
                                         </p>
                                     </div>
                                     <div
                                         class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
                                         <h4
-                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-2.5">
+                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-1">
                                             Chrono
                                         </h4>
+                                        <div class="portfolio-meta-row">
+                                            <span class="role-badge">وب‌اپ</span><span class="status-pill status-pill--done">تکمیل‌شده</span>
+                                        </div>
                                         <p>
-                                            وب اپلیکیشنی برای مدیریت زمان و امور
+                                            وب‌اپلیکیشنی برای مدیریت زمان و امور
                                         </p>
                                     </div>
                                 </li>
-                                <li>
-                                    <div class="flex items-center justify-between  md:w-64 md:block">
-                                        <h6
-                                            class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
-                                            خانوم دیجیتال
-                                        </h6>
-                                        <p class="max-md:hidden text-[13px] md:text-sm text-theme pb-2">
-                                            شهریور 1405 - مهر 1405
-                                        </p>
-                                        <p class="text-[13px] md:text-sm text-theme pb-2">
-                                            وردپرس
-                                        </p>
-                                    </div>
-                                    <div
-                                        class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
-                                        <h4
-                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-2.5">
-                                            <a href="https://irshrae.ir/"
-                                                class="transition duration-300 dark:hover:text-theme"
-                                                target="_blank" rel="noopener noreferrer">Irshrae.ir</a>
-                                        </h4>
-                                        <p>
-                                            پیاده‌سازی از روی طرح فیگما
-                                        </p>
-                                    </div>
-                                </li>
-                                <li>
-                                    <div class="flex items-center justify-between  md:w-64 md:block">
-                                        <h6
-                                            class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
-                                            خانوم دیجیتال
-                                        </h6>
-                                        <p class="max-md:hidden text-[13px] md:text-sm text-theme pb-2">
-                                            مرداد 1405 - مهر 1405
-                                        </p>
-                                        <p class="text-[13px] md:text-sm text-theme pb-2">
-                                            وردپرس
-                                        </p>
-                                    </div>
-                                    <div
-                                        class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
-                                        <h4
-                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-2.5">
-                                            <a href="https://mahanaco.com/"
-                                                class="transition duration-300 dark:hover:text-theme"
-                                                target="_blank" rel="noopener noreferrer">Mahanaco.com</a>
-                                        </h4>
-                                        <p>
-                                            نصب وردپرس و پیاده‌سازی از روی طرح
-                                        </p>
-                                    </div>
-                                </li>
-                                <li>
-                                    <div class="flex items-center justify-between  md:w-64 md:block">
+                                <li class="portfolio-item" data-categories="tools">
+                                    <div class="flex items-center justify-between md:w-64 md:block">
                                         <h6
                                             class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
                                             دانشگاهی
@@ -1979,24 +1992,25 @@
                                             خرداد 1405 - تیر 1405
                                         </p>
                                         <p class="text-[13px] md:text-sm text-theme pb-2">
-                                            برنامه نویسی (سی شارپ)
+                                            برنامه‌نویسی (سی‌شارپ)
                                         </p>
                                     </div>
                                     <div
                                         class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
                                         <h4
-                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-2.5">
-                                            <a href="https://github.com/soheilabbasnia/magic-square-game"
-                                                class="transition duration-300 dark:hover:text-theme"
-                                                target="_blank" rel="noopener noreferrer">Magic Square Game</a>
+                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-1">
+                                            <a href="https://github.com/soheilabbasnia/magic-square-game" class="transition duration-300 dark:hover:text-theme" target="_blank" rel="noopener noreferrer">Magic Square Game</a>
                                         </h4>
+                                        <div class="portfolio-meta-row">
+                                            <span class="role-badge">C#</span><span class="status-pill status-pill--done">تکمیل‌شده</span>
+                                        </div>
                                         <p>
-                                            بازی مربع جادویی، یک پروژه دانشگاهی با سی شارپ
+                                            بازی مربع جادویی، یک پروژه دانشگاهی با سی‌شارپ
                                         </p>
                                     </div>
                                 </li>
-                                <li>
-                                    <div class="flex items-center justify-between  md:w-64 md:block">
+                                <li class="portfolio-item" data-categories="tools">
+                                    <div class="flex items-center justify-between md:w-64 md:block">
                                         <h6
                                             class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
                                             شخصی
@@ -2011,18 +2025,19 @@
                                     <div
                                         class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
                                         <h4
-                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-2.5">
-                                            <a href="https://github.com/soheilabbasnia/titanic-eda"
-                                                class="transition duration-300 dark:hover:text-theme"
-                                                target="_blank" rel="noopener noreferrer">Titanic EDA</a>
+                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-1">
+                                            <a href="https://github.com/soheilabbasnia/titanic-eda" class="transition duration-300 dark:hover:text-theme" target="_blank" rel="noopener noreferrer">Titanic EDA</a>
                                         </h4>
+                                        <div class="portfolio-meta-row">
+                                            <span class="role-badge">علم داده</span><span class="status-pill status-pill--done">تکمیل‌شده</span>
+                                        </div>
                                         <p>
                                             انجام EDA بر روی دیتاست معروف تایتانیک
                                         </p>
                                     </div>
                                 </li>
-                                <li>
-                                    <div class="flex items-center justify-between  md:w-64 md:block">
+                                <li class="portfolio-item" data-categories="tools">
+                                    <div class="flex items-center justify-between md:w-64 md:block">
                                         <h6
                                             class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
                                             شخصی
@@ -2037,18 +2052,19 @@
                                     <div
                                         class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
                                         <h4
-                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-2.5">
-                                            <a href="https://github.com/soheilabbasnia/learning-data-science"
-                                                class="transition duration-300 dark:hover:text-theme"
-                                                target="_blank" rel="noopener noreferrer">Learning Data Science</a>
+                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-1">
+                                            <a href="https://github.com/soheilabbasnia/learning-data-science" class="transition duration-300 dark:hover:text-theme" target="_blank" rel="noopener noreferrer">Learning Data Science</a>
                                         </h4>
+                                        <div class="portfolio-meta-row">
+                                            <span class="role-badge">علم داده</span><span class="status-pill status-pill--done">تکمیل‌شده</span>
+                                        </div>
                                         <p>
-                                            متشکل از مثال هایی برای یادگیری علم داده به همراه تعدادی دیتاست
+                                            متشکل از مثال‌هایی برای یادگیری علم داده به همراه تعدادی دیتاست
                                         </p>
                                     </div>
                                 </li>
-                                <li>
-                                    <div class="flex items-center justify-between  md:w-64 md:block">
+                                <li class="portfolio-item" data-categories="tools">
+                                    <div class="flex items-center justify-between md:w-64 md:block">
                                         <h6
                                             class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
                                             شخصی
@@ -2057,25 +2073,25 @@
                                             مرداد 1404 - شهریور 1404
                                         </p>
                                         <p class="text-[13px] md:text-sm text-theme pb-2">
-                                            برنامه نویسی
+                                            برنامه‌نویسی
                                         </p>
                                     </div>
                                     <div
                                         class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
                                         <h4
-                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-2.5">
-                                            <a href="https://github.com/soheilabbasnia/tic-toc-toe"
-                                                class="transition duration-300 dark:hover:text-theme"
-                                                target="_blank" rel="noopener noreferrer">Tic Toc
-                                                Toe</a>
+                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-1">
+                                            <a href="https://github.com/soheilabbasnia/tic-toc-toe" class="transition duration-300 dark:hover:text-theme" target="_blank" rel="noopener noreferrer">Tic Toc Toe</a>
                                         </h4>
+                                        <div class="portfolio-meta-row">
+                                            <span class="role-badge">پایتون</span><span class="status-pill status-pill--done">تکمیل‌شده</span>
+                                        </div>
                                         <p>
                                             بازی Tic Toc Toe تحت خط فرمان با استفاده از پایتون
                                         </p>
                                     </div>
                                 </li>
-                                <li>
-                                    <div class="flex items-center justify-between  md:w-64 md:block">
+                                <li class="portfolio-item" data-categories="design">
+                                    <div class="flex items-center justify-between md:w-64 md:block">
                                         <h6
                                             class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
                                             برگ بنفش
@@ -2090,18 +2106,19 @@
                                     <div
                                         class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
                                         <h4
-                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-2.5">
-                                            <a href="https://sinwork.ir"
-                                                class="transition duration-300 dark:hover:text-theme"
-                                                target="_blank" rel="noopener noreferrer">Sinwork.ir</a>
+                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-1">
+                                            <a href="https://sinwork.ir" class="transition duration-300 dark:hover:text-theme" target="_blank" rel="noopener noreferrer">Sinwork.ir</a>
                                         </h4>
+                                        <div class="portfolio-meta-row">
+                                            <span class="role-badge">طراحی سایت</span><span class="status-pill status-pill--done">تکمیل‌شده</span>
+                                        </div>
                                         <p>
                                             رزومه شخصی آقای سینا طاهریان (مهندس شبکه)، با همکاری برگ بنفش
                                         </p>
                                     </div>
                                 </li>
-                                <li>
-                                    <div class="flex items-center justify-between  md:w-64 md:block">
+                                <li class="portfolio-item" data-categories="tools">
+                                    <div class="flex items-center justify-between md:w-64 md:block">
                                         <h6
                                             class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
                                             شخصی
@@ -2110,24 +2127,25 @@
                                             آبان 1403 - آذر 1403
                                         </p>
                                         <p class="text-[13px] md:text-sm text-theme pb-2">
-                                            برنامه نویسی وب
+                                            برنامه‌نویسی وب
                                         </p>
                                     </div>
                                     <div
                                         class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
                                         <h4
-                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-2.5">
-                                            <a href="https://github.com/soheilabbasnia/rss/"
-                                                class="transition duration-300 dark:hover:text-theme"
-                                                target="_blank" rel="noopener noreferrer">RSS</a>
+                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-1">
+                                            <a href="https://github.com/soheilabbasnia/rss/" class="transition duration-300 dark:hover:text-theme" target="_blank" rel="noopener noreferrer">RSS</a>
                                         </h4>
+                                        <div class="portfolio-meta-row">
+                                            <span class="role-badge">JavaScript</span><span class="status-pill status-pill--done">تکمیل‌شده</span>
+                                        </div>
                                         <p>
-                                            پروژه RSS برای گرفتن آخرین ها از feed با JS
+                                            پروژه RSS برای گرفتن آخرین‌ها از feed با JS
                                         </p>
                                     </div>
                                 </li>
-                                <li>
-                                    <div class="flex items-center justify-between  md:w-64 md:block">
+                                <li class="portfolio-item" data-categories="design">
+                                    <div class="flex items-center justify-between md:w-64 md:block">
                                         <h6
                                             class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
                                             گروه میزبان
@@ -2142,18 +2160,19 @@
                                     <div
                                         class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
                                         <h4
-                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-2.5">
-                                            <a href="https://hatamteb.ir"
-                                                class="transition duration-300 dark:hover:text-theme"
-                                                target="_blank" rel="noopener noreferrer">Hatamteb.ir</a>
+                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-1">
+                                            <a href="https://hatamteb.ir" class="transition duration-300 dark:hover:text-theme" target="_blank" rel="noopener noreferrer">Hatamteb.ir</a>
                                         </h4>
+                                        <div class="portfolio-meta-row">
+                                            <span class="role-badge">طراحی سایت</span><span class="status-pill status-pill--done">تکمیل‌شده</span>
+                                        </div>
                                         <p>
-                                            پیاده سازی یک سایت فروشگاهی با وردپرس
+                                            پیاده‌سازی یک سایت فروشگاهی با وردپرس
                                         </p>
                                     </div>
                                 </li>
-                                <li>
-                                    <div class="flex items-center justify-between  md:w-64 md:block">
+                                <li class="portfolio-item" data-categories="design">
+                                    <div class="flex items-center justify-between md:w-64 md:block">
                                         <h6
                                             class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
                                             گروه میزبان
@@ -2168,18 +2187,19 @@
                                     <div
                                         class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
                                         <h4
-                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-2.5">
-                                            <a href="https://mizbanco.net"
-                                                class="transition duration-300 dark:hover:text-theme"
-                                                target="_blank" rel="noopener noreferrer">Mizbanco.net</a>
+                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-1">
+                                            <a href="https://mizbanco.net" class="transition duration-300 dark:hover:text-theme" target="_blank" rel="noopener noreferrer">Mizbanco.net</a>
                                         </h4>
+                                        <div class="portfolio-meta-row">
+                                            <span class="role-badge">طراحی سایت</span><span class="status-pill status-pill--done">تکمیل‌شده</span>
+                                        </div>
                                         <p>
                                             یک سایت هاستینگ و دیجیتال مارکتینگ
                                         </p>
                                     </div>
                                 </li>
-                                <li>
-                                    <div class="flex items-center justify-between  md:w-64 md:block">
+                                <li class="portfolio-item" data-categories="tools">
+                                    <div class="flex items-center justify-between md:w-64 md:block">
                                         <h6
                                             class="text-sm font-medium text-black dark:text-white text-opacity-60 md:text-base md:text-opacity-100 pb-2">
                                             شخصی
@@ -2188,33 +2208,175 @@
                                             تیر 1403 - مرداد 1403
                                         </p>
                                         <p class="text-[13px] md:text-sm text-theme pb-2">
-                                            برنامه نویسی
+                                            برنامه‌نویسی
                                         </p>
                                     </div>
                                     <div
                                         class="md:flex-1 md:pr-16 relative md:before:content-[''] md:before:absolute md:before:-right-1 md:before:top-3 md:before:w-2 md:before:h-2 md:before:bg-theme md:before:rounded-full md:before:shadow-dots_glow">
                                         <h4
-                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-2.5">
-                                            <a href="https://github.com/soheilabbasnia/head-master"
-                                                class="transition duration-300 dark:hover:text-theme"
-                                                target="_blank" rel="noopener noreferrer">Head
-                                                Master</a>
+                                            class="text-xl xl:text-2xl font-medium xl:font-medium leading-7 text-black dark:text-white mb-1">
+                                            <a href="https://github.com/soheilabbasnia/head-master" class="transition duration-300 dark:hover:text-theme" target="_blank" rel="noopener noreferrer">Head Master</a>
                                         </h4>
+                                        <div class="portfolio-meta-row">
+                                            <span class="role-badge">پایتون</span><span class="status-pill status-pill--done">تکمیل‌شده</span>
+                                        </div>
                                         <p>
-                                            برنامه مدیریت امور تحت خز فرمان با پایتون
+                                            برنامه مدیریت امور تحت خط فرمان با پایتون
                                         </p>
                                     </div>
                                 </li>
                             </ul>
                         </div>
-
                     </div>
 
                 </div>
                 <!-- Portfolio Section End -->
 
+                <!-- Pricing Section Start -->
+                <div data-scroll-index="6" id="pricing">
+                    <div
+                        class="resume-section px-5 py-8 md:p-8 bg-white dark:bg-nightBlack rounded-2xl lg:p-10 2xl:p-13">
+                        <div class="pricing-header-row">
+                            <div
+                                class="inline-flex items-center gap-2 px-4 py-2 text-xs tracking-wide text-black dark:text-white border lg:px-5 section-name border-platinum dark:border-greyBlack200 rounded-4xl">
+                                <i class="fal fa-tags text-theme"></i>
+                                تعرفه‌ها
+                            </div>
+                            <button type="button" class="pricing-free-badge" data-open-consult
+                                data-plan="" data-service="مشاوره عمومی">
+                                <i class="fal fa-calendar-check"></i>
+                                ۳۰ دقیقه مشاوره رایگان
+                            </button>
+                        </div>
+                        <div class="mb-8 section-title">
+                            <h2
+                                class="title text-[32px] md:text-4xl lg:text-5xl font-extralight text-black dark:text-white leading-1.27">
+                                <span class="font-semibold text-theme">پلن‌ها</span> و تعرفه‌ها
+                            </h2>
+                            <p class="max-w-xxl mt-4 subtitle">
+                                تعرفه‌های شفاف و سبک برای شروع طراحی سایت، ریدیزاین، پشتیبانی یا ساخت ابزارهای هوشمند.
+                            </p>
+                        </div>
+
+                        <div class="pricing-grid">
+                            <!-- Basic Plan -->
+                            <div class="plan-card">
+                                <div class="plan-card-top">
+                                    <h3 class="plan-title">پایه</h3>
+                                    <div class="plan-toggle" role="group" aria-label="نوع سایت">
+                                        <button type="button" class="plan-toggle-btn is-active" aria-pressed="true"
+                                            data-price="۲۰ میلیون تومان" data-label="فروشگاهی"
+                                            data-plan="پایه (فروشگاهی)">فروشگاهی</button>
+                                        <button type="button" class="plan-toggle-btn" aria-pressed="false"
+                                            data-price="۱۵ میلیون تومان" data-label="شرکتی"
+                                            data-plan="پایه (شرکتی)">شرکتی</button>
+                                    </div>
+                                </div>
+                                <p class="plan-subtitle">مناسب شروع سریع و حرفه‌ای کسب‌وکار آنلاین</p>
+                                <div class="plan-price-box">
+                                    <span class="plan-price-label" id="basicPlanLabel">فروشگاهی</span>
+                                    <span class="plan-price-value" id="basicPlanPrice">۲۰ میلیون تومان</span>
+                                </div>
+                                <ul class="plan-features">
+                                    <li>طراحی ریسپانسیو با وردپرس و المنتور</li>
+                                    <li>صفحات اصلی (درباره ما، تماس، فروشگاه و محصول)</li>
+                                    <li>اتصال درگاه پرداخت و راهنمای اینماد</li>
+                                    <li>بهینه‌سازی سرعت پایه و زیرساخت سئو</li>
+                                    <li>۳ ماه پشتیبانی فنی رایگان</li>
+                                </ul>
+                                <button type="button" class="plan-cta" id="basicPlanCta" data-open-consult
+                                    data-plan="پایه (فروشگاهی)" data-service="طراحی و ریدیزاین سایت">
+                                    مشاوره رایگان
+                                </button>
+                            </div>
+
+                            <!-- Standard Plan -->
+                            <div class="plan-card">
+                                <div class="plan-card-top">
+                                    <h3 class="plan-title">متوسط</h3>
+                                </div>
+                                <p class="plan-subtitle">طراحی اختصاصی هماهنگ با هویت برند شما</p>
+                                <div class="plan-price-box">
+                                    <span class="plan-price-label">پروژه‌ای</span>
+                                    <span class="plan-price-value">۳۰ میلیون تومان</span>
+                                </div>
+                                <ul class="plan-features">
+                                    <li>همه موارد پلن پایه</li>
+                                    <li>طراحی اختصاصی و شخصی‌سازی‌شده مطابق برند</li>
+                                    <li>بهینه‌سازی پیشرفته سرعت و Core Web Vitals</li>
+                                    <li>بنرها و المان‌های گرافیکی اختصاصی صفحه اول</li>
+                                    <li>۶ ماه پشتیبانی فنی رایگان</li>
+                                </ul>
+                                <button type="button" class="plan-cta" data-open-consult
+                                    data-plan="متوسط (اختصاصی)" data-service="طراحی و ریدیزاین سایت">
+                                    مشاوره رایگان
+                                </button>
+                            </div>
+
+                            <!-- Pro Plan -->
+                            <div class="plan-card plan-card--featured">
+                                <div class="plan-card-top">
+                                    <h3 class="plan-title">حرفه‌ای</h3>
+                                    <span class="plan-badge">پیشنهاد ویژه</span>
+                                </div>
+                                <p class="plan-subtitle">مجهز به اتوماسیون، تلگرام و هوش مصنوعی</p>
+                                <div class="plan-price-box">
+                                    <span class="plan-price-label">پروژه‌ای</span>
+                                    <span class="plan-price-value">۴۰ میلیون تومان</span>
+                                </div>
+                                <ul class="plan-features">
+                                    <li>همه موارد پلن متوسط</li>
+                                    <li>اتصال بات تلگرام (اعلان سفارش یا درگاه کارت‌به‌کارت)</li>
+                                    <li>یک قابلیت هوشمند اختصاصی (چت‌بات یا اتوماسیون)</li>
+                                    <li>تحلیل فنی و رفع گلوگاه‌های عملکردی</li>
+                                    <li>۱ سال پشتیبانی فنی رایگان</li>
+                                </ul>
+                                <button type="button" class="plan-cta plan-cta--primary" data-open-consult
+                                    data-plan="حرفه‌ای (هوشمند)" data-service="طراحی و ریدیزاین سایت">
+                                    مشاوره رایگان
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Wide AI Custom Card -->
+                        <div class="ai-plan-card">
+                            <div>
+                                <div class="plan-card-top">
+                                    <h3 class="plan-title">ساخت ابزار و ایجنت هوش مصنوعی</h3>
+                                    <span class="plan-badge">اختصاصی</span>
+                                </div>
+                                <p class="plan-subtitle" style="margin-bottom:0;">
+                                    طراحی اختصاصی متناسب با فرآیندهای فروش، پشتیبانی و اتوماسیون شما
+                                </p>
+                                <ul class="ai-plan-features">
+                                    <li>تحلیل نیاز و طراحی سناریوی اختصاصی هوش مصنوعی</li>
+                                    <li>اتصال به سایت، ووکامرس، تلگرام یا سیستم‌های داخلی</li>
+                                    <li>تست کامل، استقرار روی سرور و آموزش استفاده</li>
+                                    <li>مشاوره رایگان ۳۰ دقیقه‌ای پیش از شروع پیاده‌سازی</li>
+                                </ul>
+                            </div>
+                            <div class="ai-plan-action">
+                                <div class="plan-price-box" style="margin-bottom:0;">
+                                    <span class="plan-price-label">شروع قیمت</span>
+                                    <span class="plan-price-value">۱۲ میلیون تومان</span>
+                                </div>
+                                <button type="button" class="plan-cta plan-cta--primary" data-open-consult
+                                    data-plan="ابزار و ایجنت هوش مصنوعی" data-service="ساخت ابزار و ایجنت هوش مصنوعی">
+                                    مشاوره رایگان
+                                </button>
+                            </div>
+                        </div>
+
+                        <p class="pricing-footnote">
+                            تمامی پلن‌ها همراه با ۳۰ دقیقه مشاوره رایگان پیش از شروع پروژه هستند. در پلن پایه، هزینه نسخه شرکتی ۱۵ میلیون و فروشگاهی ۲۰ میلیون تومان است. برای پشتیبانی ماهانه یا بهینه‌سازی سرعت نیز از دکمه مشاوره اقدام کنید.
+                        </p>
+                    </div>
+                </div>
+                <!-- Pricing Section End -->
+
+
                 <!-- Cetficates Section Start -->
-                <div data-scroll-index="6" id="certificate">
+                <div data-scroll-index="7" id="certificate">
 
                     <div class="blog-section px-5 py-8 md:p-8 bg-white dark:bg-nightBlack rounded-2xl lg:p-10 2xl:p-13">
                         <div
@@ -2239,7 +2401,7 @@
                                 <div class="thumbnail overflow-hidden flex col-span-12 sm:col-span-6 md:col-span-5">
                                     <a href="https://certificates.cs50.io/9d7d6ff6-1cb9-413b-b9fc-f2ec2d101bf4.pdf?size=a4"
                                         target="_blank" rel="noopener noreferrer" class="block w-full overflow-hidden rounded-xl">
-                                        <img src="../assets/img/certificate/CS50AI.png"
+                                        <img loading="lazy" decoding="async" src="../assets/img/certificate/CS50AI.webp"
                                             class="object-cover object-center w-full h-full min-h-[288px] max-h-60 md:min-h-60 transition-all duration-300 ease-in-out group-hover:scale-105"
                                             alt="Post Title">
                                     </a>
@@ -2277,7 +2439,7 @@
                                 <div class="thumbnail overflow-hidden flex col-span-12 sm:col-span-6 md:col-span-5">
                                     <a href="https://certificates.cs50.io/c1584789-67a0-462c-a41a-7229f4a8edd0.pdf?size=a4"
                                         target="_blank" rel="noopener noreferrer" class="block w-full overflow-hidden rounded-xl">
-                                        <img src="../assets/img/certificate/CS50P.png"
+                                        <img loading="lazy" decoding="async" src="../assets/img/certificate/CS50P.webp"
                                             class="object-cover object-center w-full h-full min-h-[288px] max-h-60 md:min-h-60 transition-all duration-300 ease-in-out group-hover:scale-105"
                                             alt="Post Title">
                                     </a>
@@ -2363,6 +2525,66 @@
     <script src="../assets/js/theme-mode.js"></script>
     <script src="../assets/js/script-rtl.js"></script>
     <!-- Js Library End -->
+    <script src="../assets/js/portfolio-filter.js"></script>
+    <script src="../assets/js/consultation-modal.js"></script>
+    <!-- Consultation Modal Start -->
+    <div id="consultModal" class="consult-modal" hidden role="dialog" aria-modal="true" aria-labelledby="consultModalTitle">
+        <div class="consult-dialog">
+            <button type="button" class="consult-close" aria-label="بستن">&times;</button>
+            <span class="consult-pill">مشاوره رایگان ۳۰ دقیقه‌ای</span>
+            <h3 id="consultModalTitle" class="consult-title">رزرو جلسه مشاوره تخصصی</h3>
+            <p class="consult-desc">اطلاعات زیر را وارد کنید تا برای هماهنگی جلسه یا برآورد پروژه با شما تماس بگیرم.</p>
+            <form id="consultForm" novalidate>
+                <input type="text" name="website_hp" class="consult-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+                <div class="consult-grid">
+                    <div class="consult-field">
+                        <label for="consultName">نام و نام خانوادگی *</label>
+                        <input id="consultName" name="name" type="text" required placeholder="مثلاً: علی محمدی">
+                    </div>
+                    <div class="consult-field">
+                        <label for="consultContact">شماره تماس یا آیدی تلگرام *</label>
+                        <input id="consultContact" name="contact" type="text" required placeholder="مثلاً: 09123456789 یا @id">
+                    </div>
+                    <div class="consult-field">
+                        <label for="consultService">نوع خدمت *</label>
+                        <select id="consultService" name="service" required>
+                            <option value="طراحی و ریدیزاین سایت">طراحی و ریدیزاین سایت</option>
+                            <option value="بهینه‌سازی سرعت و رفع خطا">بهینه‌سازی سرعت و رفع خطا</option>
+                            <option value="پشتیبانی و نگهداری ماهانه">پشتیبانی و نگهداری ماهانه</option>
+                            <option value="ساخت ابزار و ایجنت هوش مصنوعی">ساخت ابزار و ایجنت هوش مصنوعی</option>
+                            <option value="مشاوره عمومی">مشاوره عمومی</option>
+                        </select>
+                    </div>
+                    <div class="consult-field">
+                        <label for="consultPlan">پلن انتخاب‌شده</label>
+                        <input id="consultPlan" name="plan" type="text" placeholder="در صورت انتخاب پلن">
+                    </div>
+                    <div class="consult-field">
+                        <label for="consultSite">آدرس سایت (اختیاری)</label>
+                        <input id="consultSite" name="site_url" type="url" placeholder="https://example.com">
+                    </div>
+                    <div class="consult-field">
+                        <label for="consultSocial">آدرس شبکه‌های اجتماعی / کانال‌ها</label>
+                        <input id="consultSocial" name="social" type="text" placeholder="اینستاگرام، تلگرام و ...">
+                    </div>
+                    <div class="consult-field consult-field--full">
+                        <label for="consultMessage">توضیحات تکمیلی (اختیاری)</label>
+                        <textarea id="consultMessage" name="message" rows="3" placeholder="هدف، وضعیت فعلی یا سوالی که می‌خواهید در جلسه بررسی شود..."></textarea>
+                    </div>
+                    <div class="consult-field consult-field--full">
+                        <label class="consult-check">
+                            <input type="checkbox" required>
+                            <span>موافقم که سهیل عباس‌نیا در مورد درخواست من با من تماس بگیرد.</span>
+                        </label>
+                    </div>
+                </div>
+                <div id="consultStatus" class="consult-status" hidden></div>
+                <button type="submit" id="consultSubmit" class="consult-submit">ثبت درخواست مشاوره رایگان</button>
+            </form>
+        </div>
+    </div>
+    <!-- Consultation Modal End -->
+
 </body>
 
 </html>

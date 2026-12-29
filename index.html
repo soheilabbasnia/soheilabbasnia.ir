@@ -7,16 +7,24 @@
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; base-uri 'self';">
     <meta http-equiv="X-Content-Type-Options" content="nosniff">
     <meta name="referrer" content="strict-origin-when-cross-origin">
-    <meta http-equiv="refresh" content="0; url=./en/">
     <link rel="canonical" href="https://soheilabbasnia.ir/en/">
-    <title>Redirecting...</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/img/logo-sa.svg">
+    <title>Soheil Abbasnia</title>
     <script>
-        window.location.replace("./en/");
+        (function () {
+            var p = window.location.pathname;
+            if (p !== "/" && p !== "/index.html") {
+                return;
+            }
+            var langs = navigator.languages || [navigator.language || ""];
+            var isFa = langs.some(function (l) { return /^fa/i.test(l); });
+            window.location.replace(isFa ? "/fa/" : "/en/");
+        })();
     </script>
 </head>
 <body>
     <noscript>
-        <p>If you are not redirected automatically, follow this <a href="./en/">link to English version</a> or <a href="./fa/">Persian version</a>.</p>
+        <p>Choose your language: <a href="/fa/">فارسی</a> | <a href="/en/">English</a></p>
     </noscript>
 </body>
 </html>

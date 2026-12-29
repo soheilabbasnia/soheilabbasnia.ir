@@ -1,0 +1,219 @@
+/* Portfolio filters, role badges, status pills & multi-phase mini-timeline */
+.portfolio-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+}
+
+.portfolio-filter-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.45rem 1rem;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    line-height: 1.4;
+    border-radius: 9999px;
+    border: 1px solid #e8e8e8;
+    background-color: transparent;
+    color: #555555;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.dark .portfolio-filter-btn {
+    border-color: #333333;
+    color: #b5b5b5;
+}
+
+.portfolio-filter-btn:hover {
+    border-color: #00bc91;
+    color: #00bc91;
+}
+
+.portfolio-filter-btn.is-active {
+    background-color: #00bc91;
+    border-color: #00bc91;
+    color: #ffffff;
+}
+
+.portfolio-filter-count {
+    font-size: 0.72rem;
+    opacity: 0.8;
+}
+
+.portfolio-item[hidden] {
+    display: none !important;
+}
+
+.portfolio-meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem;
+    margin-top: 0.5rem;
+    margin-bottom: 0.65rem;
+}
+
+.role-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.18rem 0.6rem;
+    font-size: 0.72rem;
+    font-weight: 500;
+    line-height: 1.4;
+    border-radius: 9999px;
+    background-color: rgba(0, 188, 145, 0.1);
+    color: #069c7a;
+    border: 1px solid rgba(0, 188, 145, 0.22);
+}
+
+.dark .role-badge {
+    background-color: rgba(0, 188, 145, 0.14);
+    color: #00bc91;
+    border-color: rgba(0, 188, 145, 0.3);
+}
+
+.status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.18rem 0.65rem;
+    font-size: 0.72rem;
+    font-weight: 500;
+    line-height: 1.4;
+    border-radius: 9999px;
+}
+
+.status-pill::before {
+    content: "";
+    width: 0.4rem;
+    height: 0.4rem;
+    border-radius: 9999px;
+    background-color: currentColor;
+}
+
+.status-pill--active {
+    background-color: rgba(0, 188, 145, 0.12);
+    color: #059669;
+    border: 1px solid rgba(0, 188, 145, 0.28);
+}
+
+.dark .status-pill--active {
+    color: #34d399;
+}
+
+.status-pill--done {
+    background-color: rgba(112, 112, 112, 0.1);
+    color: #555555;
+    border: 1px solid rgba(112, 112, 112, 0.2);
+}
+
+.dark .status-pill--done {
+    background-color: rgba(255, 255, 255, 0.06);
+    color: #a3a3a3;
+    border-color: rgba(255, 255, 255, 0.12);
+}
+
+.phase-timeline {
+    margin: 0.65rem 0 0;
+    padding: 0;
+    padding-inline-start: 1rem;
+    border-inline-start: 2px solid #e8e8e8;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.dark .phase-timeline {
+    border-inline-start-color: #333333;
+}
+
+.phase-timeline li {
+    position: relative;
+    font-size: 0.875rem;
+    line-height: 1.6;
+    border: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    display: block !important;
+}
+
+.phase-timeline li::before {
+    content: "";
+    position: absolute;
+    inset-inline-start: calc(-1rem - 5px);
+    top: 0.55rem;
+    width: 8px;
+    height: 8px;
+    border-radius: 9999px;
+    background-color: #00bc91;
+}
+
+.phase-date {
+    font-size: 0.78rem;
+    font-weight: 500;
+    color: #00bc91;
+    margin-inline-end: 0.45rem;
+}
+
+/* Ensure vertical timeline line renders reliably in both LTR and RTL */
+@media (min-width: 768px) {
+    #portfolio .experience > ul {
+        position: relative;
+    }
+
+    #portfolio .experience > ul::before {
+        content: "";
+        position: absolute;
+        inset-inline-start: 16rem;
+        top: 0.75rem;
+        bottom: 0.75rem;
+        height: auto;
+        transform: none;
+        border-inline-start: 1px solid #e8e8e8;
+        border-right: 0;
+    }
+
+    .dark #portfolio .experience > ul::before {
+        border-inline-start-color: #2d2e2f;
+    }
+}
+
+.portfolio-more-wrap {
+    margin-top: 2rem;
+    text-align: center;
+}
+
+.portfolio-more-wrap[hidden] {
+    display: none !important;
+}
+
+.portfolio-more-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.65rem 1.65rem;
+    font-size: 0.85rem;
+    font-weight: 500;
+    border-radius: 1.875rem;
+    border: 1px solid #00bc91;
+    background-color: transparent;
+    color: #00bc91;
+    cursor: pointer;
+    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+.portfolio-more-btn:hover {
+    background-color: #069c7a;
+    border-color: #069c7a;
+    color: #ffffff;
+}
+
+@media (max-width: 767px) {
+    .portfolio-item {
+        padding: 1.25rem;
+    }
+}
