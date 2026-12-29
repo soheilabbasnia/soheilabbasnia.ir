@@ -96,6 +96,40 @@
         var lang = document.documentElement.getAttribute("lang") || "fa";
         var isFa = lang.toLowerCase().indexOf("fa") === 0;
 
+        // Add subtle prev/next buttons under the 2.3x pricing carousel
+        var pricingGrid = document.querySelector(".pricing-grid");
+        if (pricingGrid && !document.querySelector(".pricing-nav")) {
+            var navWrap = document.createElement("div");
+            navWrap.className = "pricing-nav";
+
+            var prevBtn = document.createElement("button");
+            prevBtn.type = "button";
+            prevBtn.className = "pricing-nav-btn";
+            prevBtn.setAttribute("aria-label", isFa ? "قبلی" : "Previous");
+            prevBtn.textContent = isFa ? "›" : "‹";
+
+            var nextBtn = document.createElement("button");
+            nextBtn.type = "button";
+            nextBtn.className = "pricing-nav-btn";
+            nextBtn.setAttribute("aria-label", isFa ? "بعدی" : "Next");
+            nextBtn.textContent = isFa ? "‹" : "›";
+
+            function slideStep(dir) {
+                var card = pricingGrid.querySelector(".plan-card");
+                var step = card ? card.offsetWidth + 20 : 320;
+                // In RTL browsers, negative scrollLeft moves forward
+                var delta = isFa ? -dir * step : dir * step;
+                pricingGrid.scrollBy({ left: delta, behavior: "smooth" });
+            }
+
+            prevBtn.addEventListener("click", function () { slideStep(-1); });
+            nextBtn.addEventListener("click", function () { slideStep(1); });
+
+            navWrap.appendChild(prevBtn);
+            navWrap.appendChild(nextBtn);
+            pricingGrid.parentNode.insertBefore(navWrap, pricingGrid.nextSibling);
+        }
+
         // Toggle inside basic plan card (Store / Corporate)
         var toggleBtns = Array.prototype.slice.call(
             document.querySelectorAll(".plan-toggle-btn")

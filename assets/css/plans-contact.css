@@ -37,15 +37,68 @@
 }
 
 .pricing-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    display: flex;
     gap: 1.25rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    padding-bottom: 0.75rem;
+    -webkit-overflow-scrolling: touch;
+}
+
+.pricing-grid > .plan-card {
+    flex: 0 0 43%;
+    min-width: 280px;
+    scroll-snap-align: start;
 }
 
 @media (max-width: 1023px) {
-    .pricing-grid {
-        grid-template-columns: 1fr;
+    .pricing-grid > .plan-card {
+        flex: 0 0 68%;
+        min-width: 260px;
     }
+}
+
+@media (max-width: 639px) {
+    .pricing-grid > .plan-card {
+        flex: 0 0 84%;
+        min-width: 250px;
+    }
+}
+
+.pricing-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-top: 0.5rem;
+}
+
+.pricing-nav-btn {
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: 9999px;
+    border: 1px solid #e8e8e8;
+    background-color: transparent;
+    color: #555555;
+    font-size: 1rem;
+    line-height: 1;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+}
+
+.dark .pricing-nav-btn {
+    border-color: #333333;
+    color: #b5b5b5;
+}
+
+.pricing-nav-btn:hover {
+    border-color: #00bc91;
+    color: #00bc91;
+    background-color: rgba(0, 188, 145, 0.08);
 }
 
 .plan-card {
