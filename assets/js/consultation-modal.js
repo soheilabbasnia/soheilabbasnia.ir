@@ -101,32 +101,69 @@
         if (pricingGrid && !document.querySelector(".pricing-nav")) {
             var navWrap = document.createElement("div");
             navWrap.className = "pricing-nav";
+            navWrap.setAttribute("dir", "ltr");
 
-            var prevBtn = document.createElement("button");
-            prevBtn.type = "button";
-            prevBtn.className = "pricing-nav-btn";
-            prevBtn.setAttribute("aria-label", isFa ? "قبلی" : "Previous");
-            prevBtn.textContent = isFa ? "›" : "‹";
+            var leftSvg = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>';
+            var rightSvg = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>';
 
-            var nextBtn = document.createElement("button");
-            nextBtn.type = "button";
-            nextBtn.className = "pricing-nav-btn";
-            nextBtn.setAttribute("aria-label", isFa ? "بعدی" : "Next");
-            nextBtn.textContent = isFa ? "‹" : "›";
+            var leftBtn = document.createElement("button");
+            leftBtn.type = "button";
+            leftBtn.className = "pricing-nav-btn";
+            leftBtn.setAttribute("aria-label", isFa ? "بعدی" : "Previous");
+            leftBtn.innerHTML = leftSvg;
 
-            function slideStep(dir) {
-                var card = pricingGrid.querySelector(".plan-card");
-                var step = card ? card.offsetWidth + 20 : 320;
-                // In RTL browsers, negative scrollLeft moves forward
-                var delta = isFa ? -dir * step : dir * step;
-                pricingGrid.scrollBy({ left: delta, behavior: "smooth" });
+            var rightBtn = document.createElement("button");
+            rightBtn.type = "button";
+            rightBtn.className = "pricing-nav-btn";
+            rightBtn.setAttribute("aria-label", isFa ? "قبلی" : "Next");
+            rightBtn.innerHTML = rightSvg;
+
+            function slideBy(px) {
+                pricingGrid.scrollBy({ left: px, behavior: "smooth" });
             }
 
-            prevBtn.addEventListener("click", function () { slideStep(-1); });
-            nextBtn.addEventListener("click", function () { slideStep(1); });
+            function getStep() {
+                var card = pricingGrid.querySelector(".plan-card");
+                return card ? card.offsetWidth + 20 : 320;
+            }
 
-            navWrap.appendChild(prevBtn);
-            navWrap.appendChild(nextBtn);
+            leftBtn.addEventListener("click", function () { slideBy(-getStep()); });
+            rightBtn.addEventListener("click", function () { slideBy(getStep()); });
+
+            navWrap.appendChild(leftBtn);
+            navWrap.appendChild(rightBtn);
+
+            // Enable desktop mouse drag ("hand" grab/grabbing) to scroll the carousel
+            var isDown = false;
+            var startX = 0;
+            var startScrollLeft = 0;
+            var moved = false;
+
+            pricingGrid.addEventListener("mousedown", function (e) {
+                if (e.button !== 0) return;
+                if (e.target.closest("button, a, input, select, textarea")) return;
+                isDown = true;
+                moved = false;
+                startX = e.pageX;
+                startScrollLeft = pricingGrid.scrollLeft;
+                pricingGrid.classList.add("is-dragging");
+            });
+
+            window.addEventListener("mousemove", function (e) {
+                if (!isDown) return;
+                var dx = e.pageX - startX;
+                if (Math.abs(dx) > 4) moved = true;
+                pricingGrid.scrollLeft = startScrollLeft - dx;
+            });
+
+            window.addEventListener("mouseup", function () {
+                if (!isDown) return;
+                isDown = false;
+                pricingGrid.classList.remove("is-dragging");
+                if (moved) {
+                    setTimeout(function () { moved = false; }, 0);
+                }
+            });
 
             var pricingSec = document.getElementById("pricing");
             var titleEl = pricingSec ? pricingSec.querySelector(".section-title") : null;
