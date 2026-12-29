@@ -127,7 +127,18 @@
 
             navWrap.appendChild(prevBtn);
             navWrap.appendChild(nextBtn);
-            pricingGrid.parentNode.insertBefore(navWrap, pricingGrid.nextSibling);
+
+            var pricingSec = document.getElementById("pricing");
+            var titleEl = pricingSec ? pricingSec.querySelector(".section-title") : null;
+            if (titleEl && titleEl.parentNode) {
+                var bar = document.createElement("div");
+                bar.className = "pricing-title-bar";
+                titleEl.parentNode.insertBefore(bar, titleEl);
+                bar.appendChild(titleEl);
+                bar.appendChild(navWrap);
+            } else {
+                pricingGrid.parentNode.insertBefore(navWrap, pricingGrid.nextSibling);
+            }
         }
 
         // Toggle inside basic plan card (Store / Corporate)
