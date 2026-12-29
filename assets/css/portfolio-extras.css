@@ -302,6 +302,27 @@ html:not(.dark) body {
     background-color: rgba(0, 188, 145, 0.35) !important;
 }
 
+/* Align service card icons cleanly with the top edge of 01 / 02 */
+#service .card-item > div:first-child {
+    align-items: flex-start;
+}
+
+#service .card-item .icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    margin-top: 0.35rem;
+    flex-shrink: 0;
+}
+
+#service .card-item .icon svg {
+    display: block;
+    width: 36px;
+    height: 36px;
+}
+
 /* Align desktop sidebar hover tooltips vertically & clear of the circle button */
 .soheilabbasnia__nav__wrapper ul li > a {
     position: relative;
