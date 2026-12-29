@@ -1,6 +1,6 @@
 @font-face {
     font-family: 'Peyda';
-    src: url('../fonts/Peyda/woff2/Peyda-ExtraLight.woff2') format('woff2'), url('../fonts/Peyda/woff/Peyda-ExtraLight.woff') format('woff');
+    src: url('../fonts/Peyda/woff2/peydaWeb-Extralight.woff2') format('woff2'), url('../fonts/Peyda/woff/peydaWeb-extralight.woff') format('woff');
     font-weight: 200;
     font-style: normal;
     font-display: swap;
@@ -8,7 +8,7 @@
 
 @font-face {
     font-family: 'Peyda';
-    src: url('../fonts/Peyda/woff2/Peyda-Light.woff2') format('woff2'), url('../fonts/Peyda/woff/Peyda-Light.woff') format('woff');
+    src: url('../fonts/Peyda/woff2/peydaWeb-Light.woff2') format('woff2'), url('../fonts/Peyda/woff/peydaWeb-light.woff') format('woff');
     font-weight: 300;
     font-style: normal;
     font-display: swap;
@@ -16,7 +16,7 @@
 
 @font-face {
     font-family: 'Peyda';
-    src: url('../fonts/Peyda/woff2/Peyda-Regular.woff2') format('woff2'), url('../fonts/Peyda/woff/Peyda-Regular.woff') format('woff');
+    src: url('../fonts/Peyda/woff2/PeydaWeb-Regular.woff2') format('woff2'), url('../fonts/Peyda/woff/PeydaWeb-Regular.woff') format('woff');
     font-weight: 400;
     font-style: normal;
     font-display: swap;
@@ -24,7 +24,7 @@
 
 @font-face {
     font-family: 'Peyda';
-    src: url('../fonts/Peyda/woff2/Peyda-Medium.woff2') format('woff2'), url('../fonts/Peyda/woff/Peyda-Medium.woff') format('woff');
+    src: url('../fonts/Peyda/woff2/PeydaWeb-Medium.woff2') format('woff2'), url('../fonts/Peyda/woff/PeydaWeb-Medium.woff') format('woff');
     font-weight: 500;
     font-style: normal;
     font-display: swap;
@@ -32,7 +32,7 @@
 
 @font-face {
     font-family: 'Peyda';
-    src: url('../fonts/Peyda/woff2/Peyda-SemiBold.woff2') format('woff2'), url('../fonts/Peyda/woff/Peyda-SemiBold.woff') format('woff');
+    src: url('../fonts/Peyda/woff2/PeydaWeb-SemiBold.woff2') format('woff2'), url('../fonts/Peyda/woff/PeydaWeb-SemiBold.woff') format('woff');
     font-weight: 600;
     font-style: normal;
     font-display: swap;
@@ -40,7 +40,7 @@
 
 @font-face {
     font-family: 'Peyda';
-    src: url('../fonts/Peyda/woff2/Peyda-Bold.woff2') format('woff2'), url('../fonts/Peyda/woff/Peyda-Bold.woff') format('woff');
+    src: url('../fonts/Peyda/woff2/PeydaWeb-Bold.woff2') format('woff2'), url('../fonts/Peyda/woff/PeydaWeb-Bold.woff') format('woff');
     font-weight: 700;
     font-style: normal;
     font-display: swap;
@@ -48,7 +48,7 @@
 
 @font-face {
     font-family: 'Peyda';
-    src: url('../fonts/Peyda/woff2/Peyda-ExtraBold.woff2') format('woff2'), url('../fonts/Peyda/woff/Peyda-ExtraBold.woff') format('woff');
+    src: url('../fonts/Peyda/woff2/PeydaWeb-ExtraBold.woff2') format('woff2'), url('../fonts/Peyda/woff/PeydaWeb-ExtraBold.woff') format('woff');
     font-weight: 800;
     font-style: normal;
     font-display: swap;
@@ -56,26 +56,69 @@
 
 
 [dir="rtl"] body,
-h1,
-h2,
-h3,
-h4,
-h5,
-h6,
-p,
-a,
-span,
-div {
-    font-family: 'Peyda', sans-serif !important;
+[dir="rtl"] h1,
+[dir="rtl"] h2,
+[dir="rtl"] h3,
+[dir="rtl"] h4,
+[dir="rtl"] h5,
+[dir="rtl"] h6,
+[dir="rtl"] p,
+[dir="rtl"] a,
+[dir="rtl"] span,
+[dir="rtl"] li,
+[dir="rtl"] button,
+[dir="rtl"] input,
+[dir="rtl"] select,
+[dir="rtl"] textarea,
+[dir="rtl"] div {
+    font-family: 'Peyda', sans-serif;
 }
 
-p {
-    font-size: 1.1rem;
+[dir="rtl"] .subtitle,
+[dir="rtl"] .experience p {
+    font-size: 1rem;
+    line-height: 1.85;
 }
 
+[dir="rtl"] .section-name {
+    font-size: 0.85rem;
+}
 
-.\*\:text-regular>* {
-  font-size: 1.1rem;
+[dir="rtl"] .role-badge,
+[dir="rtl"] .status-pill {
+    font-size: 0.78rem;
+    padding: 0.22rem 0.68rem;
+}
+
+[dir="rtl"] .phase-timeline li {
+    font-size: 0.94rem;
+    line-height: 1.75;
+}
+
+[dir="rtl"] .phase-date {
+    font-size: 0.84rem;
+}
+
+[dir="rtl"] .plan-features li,
+[dir="rtl"] .ai-plan-features li {
+    font-size: 0.92rem;
+    line-height: 1.7;
+}
+
+[dir="rtl"] .plan-subtitle {
+    font-size: 0.9rem;
+}
+
+[dir="rtl"] .service-card-link {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    height: 100%;
+}
+
+.service-card-link:hover .service-card-box,
+a:hover > .card-item {
+    border-color: #00bc91;
 }
 
 /* cd-headline for RTL */
