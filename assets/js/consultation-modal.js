@@ -1,13 +1,95 @@
 (function () {
     "use strict";
 
+    function enhanceSelect(selectEl) {
+        if (!selectEl || selectEl.dataset.enhanced === "1") return null;
+        selectEl.dataset.enhanced = "1";
+
+        var wrap = document.createElement("div");
+        wrap.className = "custom-select";
+        selectEl.parentNode.insertBefore(wrap, selectEl);
+        wrap.appendChild(selectEl);
+        selectEl.classList.add("custom-select-native");
+
+        var trigger = document.createElement("button");
+        trigger.type = "button";
+        trigger.className = "custom-select-trigger";
+        trigger.setAttribute("aria-haspopup", "listbox");
+        trigger.setAttribute("aria-expanded", "false");
+
+        var labelSpan = document.createElement("span");
+        var arrowSpan = document.createElement("span");
+        arrowSpan.className = "custom-select-arrow";
+        trigger.appendChild(labelSpan);
+        trigger.appendChild(arrowSpan);
+        wrap.appendChild(trigger);
+
+        var menu = document.createElement("ul");
+        menu.className = "custom-select-menu";
+        menu.setAttribute("role", "listbox");
+        wrap.appendChild(menu);
+
+        function sync() {
+            var currentOpt = selectEl.options[selectEl.selectedIndex];
+            labelSpan.textContent = currentOpt ? currentOpt.textContent : "";
+            var optEls = menu.querySelectorAll(".custom-select-option");
+            Array.prototype.forEach.call(optEls, function (li) {
+                var active = li.getAttribute("data-value") === selectEl.value;
+                li.classList.toggle("is-selected", active);
+                li.setAttribute("aria-selected", active ? "true" : "false");
+            });
+        }
+
+        function closeMenu() {
+            wrap.classList.remove("is-open");
+            trigger.setAttribute("aria-expanded", "false");
+        }
+
+        Array.prototype.forEach.call(selectEl.options, function (opt) {
+            var li = document.createElement("li");
+            li.className = "custom-select-option";
+            li.setAttribute("role", "option");
+            li.setAttribute("data-value", opt.value);
+            li.textContent = opt.textContent;
+            li.addEventListener("click", function () {
+                selectEl.value = opt.value;
+                sync();
+                closeMenu();
+            });
+            menu.appendChild(li);
+        });
+
+        trigger.addEventListener("click", function (e) {
+            e.stopPropagation();
+            var isOpen = wrap.classList.toggle("is-open");
+            trigger.setAttribute("aria-expanded", isOpen ? "true" : "false");
+        });
+
+        document.addEventListener("click", function (e) {
+            if (!wrap.contains(e.target)) closeMenu();
+        });
+
+        document.addEventListener("keydown", function (e) {
+            if (e.key === "Escape") closeMenu();
+        });
+
+        selectEl.addEventListener("change", sync);
+        sync();
+
+        return { sync: sync, close: closeMenu };
+    }
+
     function initPricingAndModal() {
         var modal = document.getElementById("consultModal");
         if (!modal) return;
 
+        // Ensure hidden attribute does not block CSS fade transitions
+        modal.removeAttribute("hidden");
+
         var form = document.getElementById("consultForm");
         var planInput = document.getElementById("consultPlan");
         var serviceSelect = document.getElementById("consultService");
+        var customSelectCtrl = enhanceSelect(serviceSelect);
         var statusBox = document.getElementById("consultStatus");
         var submitBtn = document.getElementById("consultSubmit");
         var closeBtn = modal.querySelector(".consult-close");
@@ -56,17 +138,27 @@
         function openModal(planName, serviceVal) {
             clearStatus();
             if (planInput) planInput.value = planName || "";
-            if (serviceSelect && serviceVal) serviceSelect.value = serviceVal;
-            modal.hidden = false;
+            if (serviceSelect && serviceVal) {
+                serviceSelect.value = serviceVal;
+                if (customSelectCtrl) customSelectCtrl.sync();
+            }
+            modal.classList.add("is-open");
+            modal.setAttribute("aria-hidden", "false");
             document.body.style.overflow = "hidden";
-            var firstInput = modal.querySelector('input[name="name"]');
-            if (firstInput) firstInput.focus();
+            setTimeout(function () {
+                var firstInput = modal.querySelector('input[name="name"]');
+                if (firstInput) firstInput.focus();
+            }, 120);
         }
 
         function closeModal() {
-            modal.hidden = true;
+            if (customSelectCtrl) customSelectCtrl.close();
+            modal.classList.remove("is-open");
+            modal.setAttribute("aria-hidden", "true");
             document.body.style.overflow = "";
         }
+
+        modal.setAttribute("aria-hidden", "true");
 
         var openers = Array.prototype.slice.call(
             document.querySelectorAll("[data-open-consult]")
@@ -85,7 +177,7 @@
             if (e.target === modal) closeModal();
         });
         document.addEventListener("keydown", function (e) {
-            if (e.key === "Escape" && !modal.hidden) closeModal();
+            if (e.key === "Escape" && modal.classList.contains("is-open")) closeModal();
         });
 
         if (!form) return;
@@ -140,6 +232,7 @@
                             true
                         );
                         form.reset();
+                        if (customSelectCtrl) customSelectCtrl.sync();
                     } else {
                         showStatus(
                             isFa
