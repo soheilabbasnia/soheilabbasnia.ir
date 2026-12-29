@@ -208,6 +208,18 @@
                 return;
             }
 
+            var consentBox = form.querySelector('input[type="checkbox"]');
+            if (consentBox && !consentBox.checked) {
+                showStatus(
+                    isFa
+                        ? "لطفاً تیک موافقت با تماس را بزنید."
+                        : "Please agree to be contacted before submitting.",
+                    false
+                );
+                consentBox.focus();
+                return;
+            }
+
             if (submitBtn) {
                 submitBtn.disabled = true;
                 submitBtn.textContent = isFa ? "در حال ارسال..." : "Sending...";
